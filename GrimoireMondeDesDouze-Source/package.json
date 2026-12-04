@@ -1,0 +1,64 @@
+{
+  "name": "grimoire-lore",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Grimoire du Monde des Douze par Rubicon Bwork Mage",
+  "author": "Rubicon Bwork Mage",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "build:exe": "npm run build && electron-builder --win portable",
+    "build:mac": "npm run build:exe && node scripts/assemble-mac.cjs"
+  },
+  "build": {
+    "appId": "com.grimoire.mondedesdouze",
+    "productName": "Grimoire du Monde des Douze",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/main.cjs",
+      "electron/preload.cjs"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Grimoire-du-Monde-des-Douze.exe"
+    },
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    }
+  },
+  "devDependencies": {
+    "@fontsource/cinzel": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/eb-garamond": "^5.3.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7"
+  }
+}

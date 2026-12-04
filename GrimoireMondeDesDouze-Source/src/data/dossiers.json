@@ -1,0 +1,2112 @@
+{
+  "dofus-turquoise": {
+    "textFixes": [
+      [
+        "de chance prodigieuse et de coups critiques foudroyants",
+        "de chance prodigieuse et de revers du sort foudroyants"
+      ]
+    ]
+  },
+  "dofus-forgelave": {
+    "textFixes": [
+      [
+        "Sa chaleur protectrice repousse les entraves et brûle ceux qui tentent de retenir son porteur.",
+        "Sa chaleur repousse les chaînes et brûle quiconque tente de retenir celui qui le porte."
+      ],
+      [
+        "Bien au-delà de sa puissance en combat, sa quête révèle",
+        "Bien au-delà de sa puissance, sa légende révèle"
+      ]
+    ]
+  },
+  "dofus-abyssal": {
+    "textFixes": [
+      [
+        "de ruines oubliées et de machines steampunk.",
+        "de ruines oubliées et de machines à vapeur rongées par le sel."
+      ],
+      [
+        "Sa magie s'adapte au rythme du combat, offrant tantôt la vitesse pour frapper de loin, tantôt la vivacité pour dominer au corps à corps, à l'image des courants imprévisibles des grands fonds.",
+        "Sa lueur change avec les marées : tantôt calme comme les fosses immobiles, tantôt furieuse comme les courants qui balaient les grands fonds."
+      ]
+    ]
+  },
+  "dofus-nebuleux": {
+    "textFixes": [
+      [
+        "récompensant les stratèges capables d'anticiper chaque tour.",
+        "comme une marée que seuls les plus patients savent lire."
+      ]
+    ]
+  },
+  "dofus-vulbis": {
+    "textFixes": [
+      [
+        "Symbole absolu de vitesse, d'esquive et de maîtrise du mouvement, son histoire",
+        "Symbole absolu de vitesse et de liberté, son histoire"
+      ]
+    ]
+  },
+  "dorigami": {
+    "textFixes": [
+      [
+        "Sa protection enveloppe son porteur à chaque victoire, récompensant la maîtrise et l'harmonie intérieure.",
+        "Il protège celui qui le porte tant que son esprit demeure en paix."
+      ],
+      [
+        "Né des arts du papier plié de Pandala et de la clarté spirituelle des esprits d'Aerdala, le Dorigami forme avec le Domakuro le duo sacré ouvrant la voie vers le Dofus Tacheté.",
+        ""
+      ]
+    ],
+    "chroniclerNote": "Note en marge : j'ai voulu en plier une copie pour ma collection. Trois jours plus tard, j'avais un cygne de travers, deux coupures au pouce et pas une once de sagesse supplémentaire."
+  },
+  "npc-6309": {
+    "faction": "Milice de Bonta · Grand Conseil",
+    "origin": "Bonta, la Cité Blanche",
+    "firstAppearance": "Né en 533 · capitaine depuis 635",
+    "traits": [
+      "Bontarien",
+      "Stratège",
+      "Inflexible"
+    ]
+  },
+  "npc-6401": {
+    "faction": "Milice de Brâkmar",
+    "origin": "Brâkmar, la Cité Sombre",
+    "firstAppearance": "Maître de Brâkmar depuis 635",
+    "traits": [
+      "Brâkmarien",
+      "Brutal",
+      "Cupide"
+    ]
+  },
+  "npc-2205": {
+    "faction": "Ancienne Gardienne du Sud",
+    "origin": "Marécages Nauséabonds, Amakna",
+    "firstAppearance": "Fille de Barda Yaga et d'Enutrof",
+    "traits": [
+      "Demi-déesse",
+      "Sorcière",
+      "Bourrue"
+    ]
+  },
+  "npc-1901": {
+    "faction": "Brocante d'Astrub",
+    "origin": "Temple d'Écaflip",
+    "firstAppearance": "Fils d'Écaflip aux neuf vies",
+    "traits": [
+      "Écaflip",
+      "Demi-dieu",
+      "Conteur"
+    ]
+  },
+  "npc-5560": {
+    "faction": "Pandassemblée",
+    "origin": "Palais de bambou, Pandala",
+    "firstAppearance": "Depuis le grand réveil de Pandala",
+    "traits": [
+      "Souveraine",
+      "Perspicace",
+      "Résolue"
+    ]
+  },
+  "npc-5583": {
+    "faction": "Dojo de Pandala",
+    "origin": "Village de Pandala",
+    "traits": [
+      "Maître martial",
+      "Serein",
+      "Exigeant"
+    ]
+  },
+  "npc-914": {
+    "faction": "Laboratoire de l'Arbre Hakam",
+    "origin": "Amakna, parmi les bergers",
+    "firstAppearance": "Fils de la déesse Féca",
+    "traits": [
+      "Demi-dieu",
+      "Alchimiste",
+      "Inconsolable"
+    ],
+    "relationLabels": {
+      "npc-930": "Savant installé sur son archipel"
+    }
+  },
+  "npc-1577": {
+    "faction": "Confrérie des chercheurs de Dofus",
+    "origin": "Amakna",
+    "traits": [
+      "Sacrieuse",
+      "Enquêtrice",
+      "Tenace"
+    ],
+    "relationLabels": {
+      "npc-813": null,
+      "npc-2205": null,
+      "npc-1578": "Membre de sa confrérie"
+    }
+  },
+  "npc-726": {
+    "faction": "Bibliotemple d'Astrub",
+    "origin": "Astrub",
+    "firstAppearance": "Auteur de l'Almanax depuis 642",
+    "traits": [
+      "Mage",
+      "Alchimiste",
+      "Érudit"
+    ],
+    "relationLabels": {
+      "npc-2205": null,
+      "npc-4323": null,
+      "npc-4310": "Bibliothécaire avec qui il restaure des grimoires"
+    }
+  },
+  "npc-5561": {
+    "faction": "Conseil spirituel de Pandala",
+    "origin": "Pandala",
+    "firstAppearance": "Vainqueur de la Pandarista",
+    "traits": [
+      "Chaman",
+      "Guérisseur",
+      "Paisible"
+    ],
+    "relationLabels": {
+      "npc-5598": null
+    }
+  },
+  "npc-2823": {
+    "faction": "Cour de Srambad",
+    "origin": "Srambad, dimension de Sram",
+    "firstAppearance": "Demi-frère de la Reine des Voleurs",
+    "traits": [
+      "Sram",
+      "Assassin",
+      "Mutique"
+    ],
+    "relationLabels": {
+      "npc-2656": null,
+      "npc-2339": null
+    }
+  },
+  "npc-6364": {
+    "faction": "Grand Conseil de Bonta",
+    "origin": "Bonta, la Cité Blanche",
+    "firstAppearance": "Intendant depuis le VIIe siècle",
+    "traits": [
+      "Bontarien",
+      "Calculateur",
+      "Extrémiste"
+    ]
+  },
+  "npc-1515": {
+    "faction": "Bibliothèque d'Incarnam",
+    "origin": "Incarnam, l'île céleste",
+    "traits": [
+      "Bibliothécaire",
+      "Érudite",
+      "Patiente"
+    ]
+  },
+  "npc-3173": {
+    "faction": "Fratrie des Oubliés",
+    "origin": "Landes Poilues d'Ecaflipus",
+    "firstAppearance": "Fils d'Écaflip",
+    "traits": [
+      "Demi-dieu",
+      "Duelliste",
+      "Rancunier"
+    ],
+    "relationLabels": {
+      "npc-3109": null,
+      "npc-3093": null
+    }
+  },
+  "npc-4325": {
+    "faction": "Conseil d'Astrub",
+    "origin": "Amakna",
+    "firstAppearance": "Né en 503 · gouverneur depuis 614",
+    "traits": [
+      "Féca",
+      "Diplomate",
+      "Incorruptible"
+    ]
+  },
+  "npc-38": {
+    "faction": "Temple Iop",
+    "origin": "Amakna",
+    "traits": [
+      "Iop",
+      "Maître d'armes",
+      "Obstiné"
+    ],
+    "relationLabels": {
+      "npc-365": null,
+      "npc-6393": null
+    }
+  },
+  "npc-2447": {
+    "faction": "Cour Sombre de Srambad",
+    "origin": "Hauts Ténébreux, Srambad",
+    "firstAppearance": "Dite fille du dieu Sram",
+    "traits": [
+      "Souveraine",
+      "Voleuse",
+      "Immortelle"
+    ]
+  },
+  "npc-930": {
+    "faction": "Île d'Otomaï",
+    "origin": "Archipel d'Otomaï",
+    "traits": [
+      "Naturaliste",
+      "Excentrique",
+      "Distrait"
+    ],
+    "relationLabels": {
+      "npc-914": "Bâtisseur de l'archipel où il travaille"
+    }
+  },
+  "npc-2052": {
+    "faction": "Shushus de Rushu",
+    "origin": "Shukrute",
+    "firstAppearance": "Démon du mois de Descendre",
+    "traits": [
+      "Démon",
+      "Stratège",
+      "Perfide"
+    ]
+  },
+  "npc-2854": {
+    "faction": "Protecteurs des Mois",
+    "origin": "Mois de Flovor",
+    "traits": [
+      "Protecteur",
+      "Colosse",
+      "Romantique"
+    ]
+  },
+  "npc-4085": {
+    "faction": "Champion de Brâkmar",
+    "origin": "Né Lukryh Leuk, berger d'Amakna",
+    "firstAppearance": "Meurtrier de Dardondakal en 132",
+    "traits": [
+      "Possédé",
+      "Immortel",
+      "Fléau de Bonta"
+    ]
+  },
+  "npc-2355": {
+    "faction": "Trône d'Enutrosor",
+    "origin": "Retraite des Éternels, Enutrosor",
+    "firstAppearance": "Désigné par le dieu Enutrof",
+    "traits": [
+      "Monarque",
+      "Paranoïaque",
+      "Avare"
+    ]
+  },
+  "npc-5598": {
+    "faction": "Gardiens de Pandala",
+    "origin": "Âme scindée d'Imagirorukam",
+    "traits": [
+      "Dragon",
+      "Encre et ombre",
+      "Impénétrable"
+    ]
+  },
+  "npc-673": {
+    "faction": "Forêt Maléfique",
+    "origin": "Part brisée de Goultard",
+    "firstAppearance": "Né en l'an 24",
+    "traits": [
+      "Iop",
+      "Possédé",
+      "Furieux"
+    ]
+  },
+  "npc-1216": {
+    "faction": "Arènes du Monde des Douze",
+    "origin": "Gisgoul, Landes de Sidimote",
+    "firstAppearance": "Fils de Cabotine et du dieu Iop",
+    "traits": [
+      "Iop",
+      "Demi-dieu",
+      "Bagarreur au grand cœur"
+    ]
+  },
+  "npc-1523": {
+    "faction": "Couronne d'Amakna",
+    "origin": "Château d'Amakna",
+    "firstAppearance": "Roi depuis la chute d'Uk'Not'Allag",
+    "traits": [
+      "Monarque",
+      "Pacifique",
+      "Prudent"
+    ]
+  },
+  "npc-2051": {
+    "faction": "Protecteurs des Mois",
+    "origin": "Mois de Javian",
+    "firstAppearance": "Protectrice depuis l'an 11",
+    "traits": [
+      "Protectrice",
+      "Rapide comme la pensée",
+      "Ennemie de Djaul"
+    ]
+  },
+  "npc-4111": {
+    "faction": "Protecteurs des Mois",
+    "origin": "Mois de Novamaire",
+    "firstAppearance": "Envoyé par Rushu, retenu par Xélor",
+    "traits": [
+      "Protecteur",
+      "Fait de brume",
+      "Énigmatique"
+    ]
+  },
+  "npc-5597": {
+    "faction": "Gardiens de Pandala",
+    "origin": "Âme scindée d'Imagirorukam",
+    "traits": [
+      "Dragon",
+      "Papier et lumière",
+      "Taciturne"
+    ]
+  },
+  "npc-2652": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "Avant-poste du Xélorium",
+    "traits": [
+      "Steamer",
+      "Savant",
+      "Tonitruant"
+    ],
+    "relationLabels": {
+      "npc-1590": null
+    }
+  },
+  "npc-3109": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "Ecaflipus",
+    "traits": [
+      "Savant",
+      "Méthodique",
+      "Insolite"
+    ]
+  },
+  "npc-1260": {
+    "faction": "Bourgade de Frigost",
+    "origin": "Île de Frigost",
+    "traits": [
+      "Artisan",
+      "Opiniâtre",
+      "Frigostien"
+    ]
+  },
+  "npc-2880": {
+    "faction": "Milice Céleste",
+    "origin": "Incarnam, l'île céleste",
+    "traits": [
+      "Kerubim",
+      "Militaire",
+      "Protecteur"
+    ]
+  },
+  "npc-1253": {
+    "faction": "Pisteurs de Frigost",
+    "origin": "Île de Frigost",
+    "traits": [
+      "Trappeur",
+      "Calme",
+      "Endurci"
+    ]
+  },
+  "npc-2437": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "Avant-poste de Srambad",
+    "traits": [
+      "Officier",
+      "Dévoué",
+      "Usé"
+    ]
+  },
+  "npc-365": {
+    "faction": "Forges de Brâkmar",
+    "origin": "Brâkmar, la Cité Sombre",
+    "traits": [
+      "Forgeron",
+      "Brâkmarien",
+      "Jaloux de ses secrets"
+    ]
+  },
+  "npc-2438": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "Avant-poste de Srambad",
+    "traits": [
+      "Enquêtrice",
+      "Scientifique",
+      "Tenace"
+    ]
+  },
+  "npc-2646": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "Avant-poste du Xélorium",
+    "traits": [
+      "Officière",
+      "Pragmatique",
+      "Directe"
+    ],
+    "relationLabels": {
+      "dofus-veilleurs": null
+    }
+  },
+  "npc-1578": {
+    "faction": "Confrérie des chercheurs de Dofus",
+    "origin": "Amakna",
+    "traits": [
+      "Zobal",
+      "Archiviste",
+      "Méfiant"
+    ],
+    "relationLabels": {
+      "npc-1580": "Collègue de la confrérie"
+    }
+  },
+  "npc-1580": {
+    "faction": "Confrérie des chercheurs de Dofus",
+    "origin": "Amakna",
+    "traits": [
+      "Sentinelle",
+      "Prudente",
+      "Lucide"
+    ]
+  },
+  "npc-1581": {
+    "faction": "Confrérie des chercheurs de Dofus",
+    "origin": "Rivages d'Amakna",
+    "traits": [
+      "Xélor",
+      "Patiente",
+      "Analytique"
+    ]
+  },
+  "npc-140": {
+    "faction": "Résistance lénalde",
+    "origin": "Île des Wabbits",
+    "firstAppearance": "Restée après l'invasion du 15 Descendre 634",
+    "traits": [
+      "Lénalde",
+      "Résistante",
+      "Obstinée"
+    ]
+  },
+  "npc-3093": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "Avant-poste d'Ecaflipus",
+    "traits": [
+      "Écaflip",
+      "Commandante",
+      "Joueuse"
+    ]
+  },
+  "npc-4310": {
+    "faction": "Bibliothèque d'Astrub",
+    "origin": "Astrub",
+    "traits": [
+      "Bibliothécaire",
+      "Érudite",
+      "Passionnée"
+    ]
+  },
+  "npc-4323": {
+    "faction": "Mercenaires d'Astrub",
+    "origin": "Astrub",
+    "traits": [
+      "Chef de caserne",
+      "Bon vivant",
+      "Débordé"
+    ]
+  },
+  "npc-4344": {
+    "faction": "Atelier des alchimistes d'Astrub",
+    "origin": "Astrub",
+    "traits": [
+      "Eniripsa",
+      "Alchimiste",
+      "Débordé"
+    ]
+  },
+  "npc-1574": {
+    "faction": "Imprimerie d'Astrub",
+    "origin": "Astrub",
+    "traits": [
+      "Gobelin",
+      "Lettré",
+      "Élégant"
+    ],
+    "relationLabels": {
+      "dofus-argente": null
+    }
+  },
+  "npc-1579": {
+    "faction": "Confrérie des chercheurs de Dofus",
+    "origin": "Montagnes d'Amakna",
+    "traits": [
+      "Iop",
+      "Éclaireuse",
+      "Sang-froid"
+    ]
+  },
+  "npc-6365": {
+    "faction": "Milice de Bonta",
+    "origin": "Bonta, la Cité Blanche",
+    "traits": [
+      "Alchimiste",
+      "Grognon",
+      "Indispensable"
+    ],
+    "relationLabels": {
+      "npc-2205": null
+    }
+  },
+  "npc-6393": {
+    "faction": "Ordre du Cœur Saignant",
+    "origin": "Brâkmar, la Cité Sombre",
+    "traits": [
+      "Guerrier",
+      "Sanguinaire",
+      "Brâkmarien"
+    ],
+    "relationLabels": {
+      "npc-6401": "Son chef de guerre"
+    }
+  },
+  "npc-6398": {
+    "faction": "Ordre de l'Esprit Malsain",
+    "origin": "Brâkmar, la Cité Sombre",
+    "firstAppearance": "Dévot d'Hécate la Mystificatrice",
+    "traits": [
+      "Illusionniste",
+      "Prêtre",
+      "Manipulateur"
+    ]
+  },
+  "npc-813": {
+    "faction": "Gardien des passages",
+    "origin": "Amakna",
+    "traits": [
+      "Serrurier",
+      "Patient",
+      "Observateur"
+    ],
+    "relationLabels": {
+      "npc-6309": null
+    }
+  },
+  "npc-3428": {
+    "faction": "Temple Huppermage",
+    "origin": "Île de Rok",
+    "firstAppearance": "Survivante des persécutions de 567",
+    "traits": [
+      "Huppermage",
+      "Résiliente",
+      "Sage"
+    ],
+    "relationLabels": {
+      "npc-5561": null
+    }
+  },
+  "npc-3712": {
+    "faction": "Temple Ouginak",
+    "origin": "Amakna",
+    "traits": [
+      "Ouginak",
+      "Sévère",
+      "Inquiet"
+    ],
+    "relationLabels": {
+      "npc-4211": null
+    }
+  },
+  "npc-4948": {
+    "faction": "Dragons du Krosmoz",
+    "origin": "Île de Crocuzko",
+    "firstAppearance": "Fille de Terrakourial",
+    "traits": [
+      "Dragonne",
+      "Mère des Dragœufs",
+      "La Mort Rouge"
+    ]
+  },
+  "npc-256": {
+    "faction": "Forges de Bonta",
+    "origin": "Venu d'Orient",
+    "traits": [
+      "Forgeur de lames",
+      "Discret",
+      "Exigeant"
+    ]
+  },
+  "npc-2339": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "Monde des Douze",
+    "traits": [
+      "Kael",
+      "Chercheur",
+      "Enthousiaste"
+    ]
+  },
+  "npc-2344": {
+    "faction": "Ordre des Voyageurs Dimensionnels",
+    "origin": "",
+    "traits": [
+      "Éclaireur",
+      "Râleur",
+      "Cobaye malgré lui"
+    ]
+  },
+  "npc-1251": {
+    "faction": "Bourgade de Frigost",
+    "origin": "Île de Frigost",
+    "traits": [
+      "Médecin",
+      "Vétéran",
+      "Surmené"
+    ]
+  },
+  "npc-3733": {
+    "faction": "Sanctuaire de Nimotopia",
+    "origin": "Île de Nimotopia",
+    "firstAppearance": "Fille du dieu Osamodas",
+    "traits": [
+      "Demi-déesse",
+      "Protectrice des bêtes",
+      "Douce"
+    ],
+    "relationLabels": {
+      "npc-2335": null,
+      "npc-4211": null
+    }
+  },
+  "npc-3923": {
+    "faction": "Ancien de la Fratrie des Oubliés",
+    "origin": "Volcan de Sidimote",
+    "traits": [
+      "Dragon",
+      "Forgeron",
+      "Métamorphe"
+    ]
+  },
+  "npc-4638": {
+    "faction": "Seigneur du Plan Astral",
+    "origin": "Rêve du Dragon",
+    "firstAppearance": "Fils de Prysmaradoth",
+    "traits": [
+      "Dragon",
+      "Maître des rêves",
+      "Insondable"
+    ]
+  },
+  "npc-42": {
+    "faction": "Temple Osamodas",
+    "origin": "Amakna",
+    "traits": [
+      "Osamodas",
+      "Dévot",
+      "Ricaneur"
+    ]
+  },
+  "npc-58": {
+    "faction": "Agence Touriste",
+    "origin": "Brâkmar",
+    "traits": [
+      "Roublard",
+      "Entrepreneur",
+      "Calculateur"
+    ]
+  },
+  "npc-4211": {
+    "faction": "Tours de la Fratrie",
+    "origin": "",
+    "traits": [
+      "Vigie",
+      "Lucide",
+      "Prudent"
+    ]
+  },
+  "npc-62": {
+    "faction": "Forges de Brâkmar",
+    "origin": "Brâkmar, la Cité Sombre",
+    "traits": [
+      "Forgeron",
+      "Implacable",
+      "Brâkmarien"
+    ]
+  },
+  "npc-201": {
+    "faction": "Tour des Ordres de Bonta",
+    "origin": "Bonta, la Cité Blanche",
+    "traits": [
+      "Sorcier",
+      "Bienveillant",
+      "Pédagogue"
+    ]
+  },
+  "npc-241": {
+    "faction": "Bijouterie Bagdoré",
+    "origin": "Bonta, la Cité Blanche",
+    "traits": [
+      "Joaillière",
+      "Œil infaillible",
+      "Exigeante"
+    ],
+    "relationLabels": {
+      "npc-277": "Rival joaillier de Brâkmar"
+    }
+  },
+  "npc-277": {
+    "faction": "Bas-fonds de Brâkmar",
+    "origin": "Brâkmar, la Cité Sombre",
+    "traits": [
+      "Joaillier",
+      "Retors",
+      "Affable"
+    ],
+    "relationLabels": {
+      "npc-241": "Rivale joaillière de Bonta"
+    }
+  },
+  "npc-1590": {
+    "faction": "Bibliothèque de Sufokia",
+    "origin": "Sufokia",
+    "traits": [
+      "Hibou",
+      "Mathémagicien",
+      "Bouillonnant"
+    ],
+    "relationLabels": {
+      "boss-4460": null
+    }
+  },
+  "npc-2656": {
+    "faction": "Muséum du Xélorium",
+    "origin": "Xélorium",
+    "traits": [
+      "Conservatrice",
+      "Infatigable",
+      "Méticuleuse"
+    ]
+  },
+  "npc-4321": {
+    "faction": "Champs de repos d'Astrub",
+    "origin": "Astrub",
+    "traits": [
+      "Prêtre",
+      "Médium",
+      "Excentrique"
+    ],
+    "relationLabels": {
+      "npc-2205": null
+    }
+  },
+  "npc-6366": {
+    "faction": "Milice de Bonta",
+    "origin": "Bonta, la Cité Blanche",
+    "traits": [
+      "Cuisinier",
+      "Intraitable",
+      "Redouté"
+    ]
+  },
+  "npc-6391": {
+    "faction": "Ordre de l'Œil Putride",
+    "origin": "Brâkmar, la Cité Sombre",
+    "firstAppearance": "Ancien membre du Triumvirat",
+    "traits": [
+      "Stratège",
+      "Disciple de Brumaire",
+      "Déchu"
+    ],
+    "relationLabels": {
+      "npc-6401": "L'a renversé et jeté au cachot en 635"
+    }
+  },
+  "npc-2335": {
+    "faction": "Fondatrice des Voyageurs Dimensionnels",
+    "origin": "Inconnue",
+    "traits": [
+      "Charismatique",
+      "Secrète",
+      "Ambitieuse"
+    ]
+  },
+  "npc-3253": {
+    "faction": "Port de Sufokia",
+    "origin": "Sufokia",
+    "traits": [
+      "Côtière",
+      "Pratique",
+      "Débrouillarde"
+    ],
+    "relationLabels": {
+      "npc-4896": null,
+      "npc-1590": null
+    }
+  },
+  "npc-57": {
+    "faction": "Ordre du Cul Botté",
+    "origin": "Amakna",
+    "traits": [
+      "Cordonnier",
+      "Fier",
+      "Flamboyant"
+    ],
+    "relationLabels": {
+      "dofus-emeraude": null
+    }
+  },
+  "npc-383": {
+    "faction": "Transporteurs brigandins",
+    "origin": "Villages d'alliances",
+    "traits": [
+      "Brigandine",
+      "Pilote",
+      "Solaire"
+    ],
+    "relationLabels": {
+      "npc-726": null,
+      "dofus-turquoise": null
+    }
+  },
+  "npc-393": {
+    "faction": "Foire du Trool",
+    "origin": "Amakna",
+    "traits": [
+      "Sadida",
+      "Voyante",
+      "Déroutante"
+    ],
+    "relationLabels": {
+      "npc-2205": null
+    }
+  },
+  "npc-783": {
+    "faction": "Archéologue indépendant",
+    "origin": "Île du Minotoror",
+    "traits": [
+      "Enutrof",
+      "Archéologue",
+      "Vantard"
+    ]
+  },
+  "npc-2218": {
+    "faction": "Disciple de Surivitna",
+    "origin": "Pandala",
+    "traits": [
+      "Apprentie chamane",
+      "Appliquée",
+      "Courageuse"
+    ]
+  },
+  "npc-2348": {
+    "faction": "Archiviste indépendante",
+    "origin": "",
+    "traits": [
+      "Archiviste",
+      "Passionnée",
+      "Méthodique"
+    ]
+  },
+  "npc-2933": {
+    "faction": "Couronne de Bonta",
+    "origin": "Lignée des Sheran Sharm",
+    "traits": [
+      "Roi",
+      "Héritier",
+      "Soucieux"
+    ]
+  },
+  "npc-3046": {
+    "faction": "Temple Huppermage",
+    "origin": "Île de Rok",
+    "traits": [
+      "Huppermage",
+      "Forgemage",
+      "Curieuse"
+    ]
+  },
+  "npc-4076": {
+    "faction": "Souveraine d'Externam",
+    "origin": "Fille du Grand Dragon",
+    "firstAppearance": "Sœur de Prysmaradoth",
+    "traits": [
+      "La Mort",
+      "Reine",
+      "Implacable"
+    ]
+  },
+  "npc-4197": {
+    "faction": "Culte des Douze",
+    "origin": "Inglorium",
+    "traits": [
+      "Héraut",
+      "Solennel",
+      "Fervent"
+    ]
+  },
+  "npc-4370": {
+    "faction": "Vétéran de la route des Dofus",
+    "origin": "",
+    "traits": [
+      "Combattant",
+      "Inflexible",
+      "Impitoyable"
+    ]
+  },
+  "npc-4896": {
+    "faction": "Témoin des pistes primordiales",
+    "origin": "",
+    "traits": [
+      "Voyageur",
+      "Craintif",
+      "Bien informé"
+    ],
+    "relationLabels": {
+      "npc-726": null
+    }
+  },
+  "npc-127": {
+    "faction": "Bibliothèque du village d'Amakna",
+    "origin": "Village d'Amakna",
+    "traits": [
+      "Hibou",
+      "Bibliothécaire",
+      "Intransigeant"
+    ],
+    "relationLabels": {
+      "npc-2205": null
+    }
+  },
+  "boss-4051": {
+    "faction": "Ancienne Milice des Kerubims",
+    "origin": "Cimetière d'Incarnam",
+    "traits": [
+      "Mort-vivant",
+      "Maudit",
+      "Ancien protecteur"
+    ],
+    "relationLabels": {
+      "boss-3238": null
+    }
+  },
+  "boss-799": {
+    "faction": "Fléau des champs",
+    "origin": "Champs d'Astrub",
+    "traits": [
+      "Plante carnassière",
+      "Vorace",
+      "Démesuré"
+    ]
+  },
+  "boss-928": {
+    "faction": "Seigneur du Château Ensablé",
+    "origin": "Calanques d'Astrub",
+    "traits": [
+      "Bâtisseur",
+      "Poreux",
+      "Vaniteux"
+    ],
+    "relationLabels": {
+      "npc-4323": null,
+      "boss-1027": null
+    }
+  },
+  "boss-147": {
+    "faction": "Troupeaux révoltés de Tainéla",
+    "origin": "Bergerie de Rotabla, Tainéla",
+    "traits": [
+      "Bouftou",
+      "Souverain",
+      "Haleine légendaire"
+    ],
+    "quote": "« Quand la couronne bêle, même les Iops reculent. » — dicton des bergers de Tainéla",
+    "relationLabels": {
+      "npc-1523": null,
+      "boss-382": null
+    }
+  },
+  "boss-2975": {
+    "faction": "Maison Fantôme",
+    "origin": "Foire du Trool",
+    "traits": [
+      "Spectre",
+      "Malicieux",
+      "Moustachu fier"
+    ],
+    "relationLabels": {
+      "boss-4860": null,
+      "boss-3476": null
+    }
+  },
+  "boss-797": {
+    "faction": "Colonie des Scarafeuilles",
+    "origin": "Temple souterrain des Scarafeuilles",
+    "traits": [
+      "Insecte",
+      "Cuirassé",
+      "Maître des quatre éléments"
+    ]
+  },
+  "boss-3238": {
+    "faction": "Sans allégeance",
+    "origin": "Cimetière d'Amakna",
+    "traits": [
+      "Chafer",
+      "Errant",
+      "Bretteur"
+    ],
+    "relationLabels": {
+      "boss-4051": null
+    }
+  },
+  "boss-800": {
+    "faction": "Protecteur des Tofus",
+    "origin": "Amakna",
+    "traits": [
+      "Tofu",
+      "Justicier",
+      "Masqué"
+    ]
+  },
+  "boss-3945": {
+    "faction": "Vilinsekts",
+    "origin": "Grenier de la brocante de Kerubim, Astrub",
+    "traits": [
+      "Insecte",
+      "Sournois",
+      "Comploteur"
+    ]
+  },
+  "boss-6903": {
+    "faction": "Akadémie des Gobs",
+    "origin": "Campement des Gobelins",
+    "traits": [
+      "Gobelin",
+      "Grincheux",
+      "Pédagogue"
+    ],
+    "relationLabels": {
+      "npc-127": null
+    }
+  },
+  "boss-792": {
+    "faction": "Village des Bworks",
+    "origin": "Campement des Bworks",
+    "traits": [
+      "Bwork",
+      "Matriarche",
+      "Colérique"
+    ]
+  },
+  "boss-252": {
+    "faction": "Forgerons Sombres d'Amakna",
+    "origin": "Donjon des Forgerons",
+    "traits": [
+      "Automate",
+      "Blindé",
+      "Gardien de trésor"
+    ]
+  },
+  "boss-1027": {
+    "faction": "Tribu des Corailleurs",
+    "origin": "Île d'Otomaï",
+    "traits": [
+      "Corailleur",
+      "Orateur",
+      "Acerbe"
+    ],
+    "relationLabels": {
+      "boss-1051": null
+    }
+  },
+  "boss-2995": {
+    "faction": "Tribus des Kwaks",
+    "origin": "Cimes d'Amakna",
+    "traits": [
+      "Oiseau géant",
+      "Imprévisible",
+      "Hargneux"
+    ],
+    "relationLabels": {
+      "boss-669": null,
+      "boss-289": null
+    }
+  },
+  "boss-1179": {
+    "faction": "Bois de Nowel",
+    "origin": "Île de Nowel",
+    "traits": [
+      "Sapin vivant",
+      "Épineux",
+      "Gardien"
+    ],
+    "relationLabels": {
+      "boss-872": null,
+      "boss-1194": null
+    }
+  },
+  "boss-7197": {
+    "faction": "Rebelles de la futaie",
+    "origin": "Île d'Albuera",
+    "traits": [
+      "Roi des bêtes",
+      "Cambrioleur",
+      "Insaisissable"
+    ],
+    "relationLabels": {
+      "npc-2447": null,
+      "npc-1901": null
+    }
+  },
+  "boss-1184": {
+    "faction": "Monarques du Clos des Blops",
+    "origin": "Lac de Cania",
+    "traits": [
+      "Blop",
+      "Gélatineux",
+      "Vorace"
+    ]
+  },
+  "boss-2960": {
+    "faction": "Tribu des Kannibouls",
+    "origin": "Île de Moon",
+    "traits": [
+      "Shaman",
+      "Mystique",
+      "Gastronome"
+    ]
+  },
+  "boss-180": {
+    "faction": "Usurpateur de l'Île des Wabbits",
+    "origin": "Île des Wabbits",
+    "firstAppearance": "De son vrai nom Bouwfe",
+    "traits": [
+      "Wabbit",
+      "Despote",
+      "Mégalomane"
+    ]
+  },
+  "boss-5653": {
+    "faction": "Fonderie des Waddicts",
+    "origin": "Île des Wabbits",
+    "traits": [
+      "Wabbit",
+      "Contremaître",
+      "Obsédé du travail"
+    ]
+  },
+  "boss-669": {
+    "faction": "Craqueleurs",
+    "origin": "Montagne des Craqueleurs",
+    "traits": [
+      "Colosse de roche",
+      "Immobile",
+      "Millénaire"
+    ],
+    "relationLabels": {
+      "boss-173": null,
+      "boss-2995": null
+    }
+  },
+  "boss-3100": {
+    "faction": "Laboratoire de Brumen Tinctorias",
+    "origin": "Landes de Sidimote",
+    "traits": [
+      "Croc Gland muté",
+      "Fumant",
+      "Imprévisible"
+    ],
+    "relationLabels": {
+      "npc-914": null
+    }
+  },
+  "boss-1051": {
+    "faction": "Mutins de l'Arche",
+    "origin": "Arche d'Otomaï",
+    "traits": [
+      "Pirate",
+      "Mutin",
+      "Sanguinaire"
+    ],
+    "relationLabels": {
+      "boss-230": null,
+      "boss-1027": null
+    }
+  },
+  "boss-5823": {
+    "faction": "Gardienne des couvées",
+    "origin": "Presqu'île des Dragœufs",
+    "traits": [
+      "Osamodas",
+      "Fière",
+      "Dresseuse de dragons"
+    ]
+  },
+  "boss-3460": {
+    "faction": "Usurpateur de l'Île des Wabbits",
+    "origin": "Terrier du Wa Wabbit",
+    "traits": [
+      "Automate",
+      "Double du tyran",
+      "Implacable"
+    ]
+  },
+  "boss-4621": {
+    "faction": "Cimetière des Mastodontes",
+    "origin": "Désert de Saharach",
+    "traits": [
+      "Mutant",
+      "Solitaire",
+      "Tranchant"
+    ],
+    "relationLabels": {
+      "boss-4609": null,
+      "boss-4726": null
+    }
+  },
+  "boss-173": {
+    "faction": "Forêt des Abraknydes",
+    "origin": "Forêt orientale d'Amakna",
+    "traits": [
+      "Abraknyde",
+      "Sorcier",
+      "Vénérable"
+    ]
+  },
+  "boss-3996": {
+    "faction": "Arak-Haï",
+    "origin": "Sous-bois d'Amakna",
+    "traits": [
+      "Arakne",
+      "Maudite",
+      "Matriarche"
+    ]
+  },
+  "boss-230": {
+    "faction": "Équipage du Perlouze",
+    "origin": "Criques de l'île de Moon",
+    "traits": [
+      "Pirate",
+      "Spectre",
+      "Maudit"
+    ],
+    "relationLabels": {
+      "boss-1051": null
+    }
+  },
+  "boss-4860": {
+    "faction": "Cirque des Magik Riktus",
+    "origin": "Route des Roulottes",
+    "firstAppearance": "Arrivé avec son chapiteau en 647",
+    "traits": [
+      "Illusionniste",
+      "Obsédé",
+      "Théâtral"
+    ],
+    "relationLabels": {
+      "boss-2975": null,
+      "boss-3476": null
+    }
+  },
+  "boss-113": {
+    "faction": "Protecteur des Porcos",
+    "origin": "Amakna",
+    "traits": [
+      "Dragon",
+      "Porcos",
+      "Insolite"
+    ],
+    "relationLabels": {
+      "npc-1216": null
+    }
+  },
+  "boss-232": {
+    "faction": "Meutes des Hauts des Hurlements",
+    "origin": "Nord des Landes de Sidimote",
+    "traits": [
+      "Meulou",
+      "Alpha",
+      "Rusé"
+    ]
+  },
+  "boss-670": {
+    "faction": "Caverne des Koalaks",
+    "origin": "Montagne des Koalaks",
+    "traits": [
+      "Craqueleur",
+      "Colosse",
+      "Tragique"
+    ]
+  },
+  "boss-3306": {
+    "faction": "Potager maudit",
+    "origin": "Amakna",
+    "traits": [
+      "Cultivateur",
+      "Maudit",
+      "Ancien champion"
+    ],
+    "relationLabels": {
+      "boss-1179": null
+    }
+  },
+  "boss-3476": {
+    "faction": "Théâtre de Dramak",
+    "origin": "Île de Kartonpath",
+    "traits": [
+      "Pantin",
+      "Marionnettiste",
+      "Sinistre"
+    ],
+    "relationLabels": {
+      "boss-4860": null,
+      "boss-2975": null
+    }
+  },
+  "boss-226": {
+    "faction": "Vénéré des Kannibouls",
+    "origin": "Île de Moon",
+    "traits": [
+      "Singe",
+      "Divinité vivante",
+      "Espiègle"
+    ]
+  },
+  "boss-5819": {
+    "faction": "Péninsule des Dragœufs",
+    "origin": "Ancienne taverne des Dragœufs",
+    "traits": [
+      "Colosse écailleux",
+      "Territorial",
+      "Titanesque"
+    ]
+  },
+  "boss-289": {
+    "faction": "Bibliothèque du Maître Corbac",
+    "origin": "Plaines de Cania",
+    "traits": [
+      "Corbeau",
+      "Archiviste",
+      "Jaloux de ses livres"
+    ]
+  },
+  "boss-872": {
+    "faction": "Imposteur de Descendre",
+    "origin": "Île de Nowel",
+    "traits": [
+      "Monstre",
+      "Imposteur",
+      "Glouton"
+    ],
+    "relationLabels": {
+      "boss-1179": null
+    }
+  },
+  "boss-1071": {
+    "faction": "Goulet du Rasboul",
+    "origin": "Île d'Otomaï",
+    "traits": [
+      "Créature végétale",
+      "Souverain",
+      "Ancien"
+    ],
+    "relationLabels": {
+      "boss-1087": null
+    }
+  },
+  "boss-940": {
+    "faction": "Égouts de Bonta",
+    "origin": "Bonta, la Cité Blanche",
+    "traits": [
+      "Rat",
+      "Aristocrate",
+      "Bretteur"
+    ]
+  },
+  "boss-939": {
+    "faction": "Égouts de Brâkmar",
+    "origin": "Brâkmar, la Cité Sombre",
+    "traits": [
+      "Rat",
+      "Conspirateur",
+      "Rancunier"
+    ]
+  },
+  "boss-6326": {
+    "faction": "Ancienne forestière de la Daimya",
+    "origin": "Plantala",
+    "traits": [
+      "Métamorphosée",
+      "Gardienne",
+      "Tragique"
+    ],
+    "relationLabels": {
+      "boss-257": null
+    }
+  },
+  "boss-121": {
+    "faction": "Labyrinthe du Minotoror",
+    "origin": "Île du Minotoror",
+    "traits": [
+      "Taurin",
+      "Champion",
+      "Mal compris"
+    ]
+  },
+  "boss-854": {
+    "faction": "Caste des Dragœufs",
+    "origin": "Péninsule des Dragœufs",
+    "firstAppearance": "Gardienne du Dofus Vulbis",
+    "traits": [
+      "Dragonne",
+      "Matriarche",
+      "Gourmande d'aventuriers"
+    ]
+  },
+  "boss-780": {
+    "faction": "Renégat de la déesse Eniripsa",
+    "origin": "Montagne des Koalaks",
+    "traits": [
+      "Eniripsa",
+      "Barde déchu",
+      "Amer"
+    ]
+  },
+  "boss-1188": {
+    "faction": "Monarques du Clos des Blops",
+    "origin": "Lac de Cania",
+    "traits": [
+      "Blop",
+      "Prismatique",
+      "Souverain"
+    ],
+    "relationLabels": {
+      "boss-827": null
+    }
+  },
+  "boss-382": {
+    "faction": "Tofulailler",
+    "origin": "Champs d'Amakna",
+    "traits": [
+      "Tofu",
+      "Monarque",
+      "Orgueilleux"
+    ],
+    "relationLabels": {
+      "boss-147": null
+    }
+  },
+  "boss-2854": {
+    "faction": "Troupeaux de Boufmouths",
+    "origin": "Serres gelées de Frigost",
+    "traits": [
+      "Boufmouth",
+      "Vétéran",
+      "Coriace"
+    ],
+    "relationLabels": {
+      "boss-2848": null
+    }
+  },
+  "boss-3618": {
+    "faction": "Volière des Truches",
+    "origin": "Bureaux saccagés",
+    "traits": [
+      "Truche",
+      "Matriarche",
+      "Autoritaire"
+    ],
+    "relationLabels": {
+      "boss-382": null,
+      "boss-289": null
+    }
+  },
+  "boss-4609": {
+    "faction": "Cacterres",
+    "origin": "Gorges de Saharach",
+    "traits": [
+      "Cacterre",
+      "Hors-la-loi",
+      "Fier"
+    ],
+    "relationLabels": {
+      "boss-4726": null,
+      "boss-4744": null,
+      "boss-4860": null
+    }
+  },
+  "boss-5664": {
+    "faction": "Croquanterie",
+    "origin": "Île de Pwâk",
+    "traits": [
+      "Colosse cacaoté",
+      "Gardien",
+      "Massif"
+    ],
+    "relationLabels": {
+      "boss-5653": null,
+      "boss-872": null
+    }
+  },
+  "boss-6256": {
+    "faction": "Esprits d'Akwadala",
+    "origin": "Vallée de la Dame des Eaux",
+    "traits": [
+      "Esprit ancestral",
+      "Sereine",
+      "Implacable"
+    ]
+  },
+  "boss-6218": {
+    "faction": "Kaskouï",
+    "origin": "Ancien repaire des Kitsounes",
+    "traits": [
+      "Tanukouï",
+      "Mécène",
+      "Potier"
+    ],
+    "relationLabels": {
+      "npc-5561": null,
+      "boss-6249": null
+    }
+  },
+  "boss-257": {
+    "faction": "Forêt des Abraknydes",
+    "origin": "Clairière centrale des Abraknydes",
+    "traits": [
+      "Abraknyde",
+      "Roi déraciné",
+      "Tragique"
+    ],
+    "relationLabels": {
+      "npc-2205": null
+    }
+  },
+  "boss-1087": {
+    "faction": "Laboratoire de la Jungle Obscure",
+    "origin": "Île d'Otomaï",
+    "traits": [
+      "Plante alchimique",
+      "Quadruple",
+      "Ahuri"
+    ],
+    "relationLabels": {
+      "boss-1071": null
+    }
+  },
+  "boss-2848": {
+    "faction": "Colonie des Mansots",
+    "origin": "Lac gelé de Frigost",
+    "traits": [
+      "Mansot",
+      "Empereur",
+      "Pêcheur"
+    ],
+    "relationLabels": {
+      "boss-2854": null
+    }
+  },
+  "boss-6204": {
+    "faction": "Dojo du Vent",
+    "origin": "Aerdala",
+    "traits": [
+      "Grand maître",
+      "Vénéré",
+      "Exigeant"
+    ]
+  },
+  "boss-6249": {
+    "faction": "Firefoux de Feudala",
+    "origin": "Feudala",
+    "traits": [
+      "Firefoux",
+      "Pyrotechnicien",
+      "Exalté"
+    ],
+    "relationLabels": {
+      "boss-6218": null
+    }
+  },
+  "boss-943": {
+    "faction": "Maîtres du Krad Jutsu",
+    "origin": "Égouts de Bonta",
+    "traits": [
+      "Rat",
+      "Ninja",
+      "Ancien justicier"
+    ]
+  },
+  "boss-2877": {
+    "faction": "Équipage du Grolandais Violent",
+    "origin": "Berceau d'Alma, Frigost",
+    "traits": [
+      "Pirate",
+      "Spectre",
+      "Increvable"
+    ],
+    "relationLabels": {
+      "boss-230": null
+    }
+  },
+  "boss-107": {
+    "faction": "Forêt Maléfique",
+    "origin": "Tertre du Long Sommeil",
+    "traits": [
+      "Iop",
+      "Maléfique",
+      "Vénéneuse"
+    ],
+    "relationLabels": {
+      "npc-1216": "Lié au passé du Dark Vlad"
+    }
+  },
+  "boss-1045": {
+    "faction": "Canopée de l'Arbre Hakam",
+    "origin": "Île d'Otomaï",
+    "traits": [
+      "Protecteur",
+      "Malicieux",
+      "Majestueux"
+    ],
+    "relationLabels": {
+      "boss-1087": null
+    }
+  },
+  "boss-827": {
+    "faction": "Labyrinthe du Minotoror",
+    "origin": "Île du Minotoror",
+    "traits": [
+      "Sorcier taurin",
+      "Véritable maître",
+      "Discret"
+    ]
+  },
+  "boss-2924": {
+    "faction": "Hypogée de l'Obsidiantre",
+    "origin": "Mont Torrideau, Frigost",
+    "traits": [
+      "Colosse d'obsidienne",
+      "Volcanique",
+      "Énigmatique"
+    ]
+  },
+  "boss-3556": {
+    "faction": "Chasseurs de kanigrous",
+    "origin": "Dents de Pierre",
+    "traits": [
+      "Chasseuse",
+      "Matriarche",
+      "Revancharde"
+    ],
+    "relationLabels": {
+      "boss-289": null,
+      "npc-6309": null
+    }
+  },
+  "boss-6388": {
+    "faction": "Seigneurs de guerre de Grobe",
+    "origin": "Île de Grobe",
+    "traits": [
+      "Spectre",
+      "Félon",
+      "Cruel"
+    ],
+    "relationLabels": {
+      "npc-5598": null
+    }
+  },
+  "boss-2967": {
+    "faction": "Givrefoux",
+    "origin": "Crevasse Perge, Frigost",
+    "traits": [
+      "Givrefoux",
+      "Roi",
+      "Frénétique"
+    ],
+    "relationLabels": {
+      "boss-2968": null
+    }
+  },
+  "boss-4726": {
+    "faction": "Vers des sables",
+    "origin": "Désert de Saharach",
+    "traits": [
+      "Léviathan",
+      "Fouisseur",
+      "Patriarche"
+    ],
+    "relationLabels": {
+      "boss-4621": null
+    }
+  },
+  "boss-6394": {
+    "faction": "Yokaïs de Grobe",
+    "origin": "Demeure des Esprits, Grobe",
+    "firstAppearance": "Âgée de plus de mille cent ans",
+    "traits": [
+      "Kitsoune",
+      "Neuf queues",
+      "Respectée"
+    ]
+  },
+  "boss-478": {
+    "faction": "Tribus Bworks",
+    "origin": "Gisgoul, Landes de Sidimote",
+    "traits": [
+      "Bwork",
+      "Champion",
+      "Légende vivante"
+    ]
+  },
+  "boss-1159": {
+    "faction": "Vénéré des Porcos",
+    "origin": "Cavernes Fungus",
+    "traits": [
+      "Divinité mineure",
+      "Champignon",
+      "Colosse"
+    ]
+  },
+  "boss-1194": {
+    "faction": "Usurpateur de Nowel",
+    "origin": "Île de Nowel",
+    "traits": [
+      "Bête difforme",
+      "Cruel",
+      "Usurpateur"
+    ]
+  },
+  "boss-2968": {
+    "faction": "Forêt Pétrifiée",
+    "origin": "Île de Frigost",
+    "firstAppearance": "Né avant la malédiction de Frigost",
+    "traits": [
+      "Esprit de la nature",
+      "Immortel",
+      "Chimère"
+    ],
+    "relationLabels": {
+      "boss-5319": null
+    }
+  },
+  "boss-2986": {
+    "faction": "Bléros de Frigost",
+    "origin": "Crocs de Verre, Frigost",
+    "traits": [
+      "Bléro",
+      "Colosse",
+      "Créature arcanique"
+    ]
+  },
+  "boss-2864": {
+    "faction": "Peuple des Gloursons",
+    "origin": "Boulgloursville, Frigost",
+    "traits": [
+      "Monarque",
+      "Déchu",
+      "Noble"
+    ]
+  },
+  "boss-2942": {
+    "faction": "Mines de Sakaï",
+    "origin": "Île de Frigost",
+    "traits": [
+      "Gobelin",
+      "Avare",
+      "Brutal"
+    ]
+  },
+  "boss-3564": {
+    "faction": "Multimen renégats",
+    "origin": "Laboratoire d'Ereziah Melkewel",
+    "traits": [
+      "Multiman",
+      "Créature artificielle",
+      "Silencieux"
+    ]
+  },
+  "boss-4803": {
+    "faction": "Chassouilleurs",
+    "origin": "Île de Nimotopia",
+    "traits": [
+      "Aristocrate",
+      "Braconnier",
+      "Prédateur"
+    ]
+  },
+  "boss-7219": {
+    "faction": "Clan Boutefeu · Marteaux-Aigris",
+    "origin": "Île d'Ereboria",
+    "traits": [
+      "Cheffe d'expédition",
+      "Obstinée",
+      "Fière"
+    ]
+  },
+  "boss-3409": {
+    "faction": "Fidèles du Comte Harebourg",
+    "origin": "Château d'Harebourg, Frigost",
+    "traits": [
+      "Brigandin",
+      "Inventeur",
+      "Capricieux"
+    ]
+  },
+  "boss-3384": {
+    "faction": "Fidèles du Comte Harebourg",
+    "origin": "Château d'Harebourg, Frigost",
+    "traits": [
+      "Cordonnier",
+      "Sadique",
+      "Maniaque"
+    ]
+  },
+  "boss-3391": {
+    "faction": "Fidèles du Comte Harebourg",
+    "origin": "Forgefroide, Frigost",
+    "traits": [
+      "Xélor",
+      "Forgemage",
+      "Glaciale"
+    ]
+  },
+  "boss-3397": {
+    "faction": "Fidèles du Comte Harebourg",
+    "origin": "Jardins d'hiver, Frigost",
+    "traits": [
+      "Alchimiste",
+      "Masqué",
+      "Obsédé d'immortalité"
+    ]
+  },
+  "boss-3416": {
+    "origin": "Château d'Harebourg, Frigost",
+    "firstAppearance": "Fils de Xélor · Seigneur de Frigost depuis 550",
+    "traits": [
+      "Xélor",
+      "Demi-dieu",
+      "Paranoïaque"
+    ]
+  },
+  "boss-3534": {
+    "faction": "Aquadôme",
+    "origin": "Fonds marins de Sufokia",
+    "traits": [
+      "Cartographe",
+      "Obsédé",
+      "Reclus"
+    ],
+    "relationLabels": {
+      "boss-4460": null
+    }
+  },
+  "boss-3828": {
+    "faction": "Krobes",
+    "origin": "Ventre de la baleine Kidibom",
+    "traits": [
+      "Parasite",
+      "Abomination",
+      "Souverain"
+    ]
+  },
+  "boss-4460": {
+    "faction": "Équipage du Mobilus",
+    "origin": "Abysses de Sufokia",
+    "traits": [
+      "Steamer",
+      "Navigateur",
+      "Fantôme"
+    ],
+    "relationLabels": {
+      "boss-3534": null
+    }
+  },
+  "boss-4453": {
+    "faction": "Culte de Koutoulou",
+    "origin": "Fosse de R'lyugluglu",
+    "traits": [
+      "Rejeton",
+      "Indicible",
+      "Étranger aux Douze"
+    ]
+  },
+  "boss-4444": {
+    "faction": "Peuple des Trithons",
+    "origin": "Palais submergé, Sufokia",
+    "traits": [
+      "Trithon",
+      "Reine",
+      "Belliqueuse"
+    ]
+  },
+  "boss-4744": {
+    "faction": "Pyramide Maudite",
+    "origin": "Désert de Saharach",
+    "traits": [
+      "Reine",
+      "Spectre",
+      "Rancunière"
+    ],
+    "relationLabels": {
+      "boss-4726": null,
+      "boss-4609": null
+    }
+  },
+  "boss-4882": {
+    "faction": "Lignée Katrepat",
+    "origin": "Manoir Katrepat, Sidimote",
+    "traits": [
+      "Shushess",
+      "Vampyre",
+      "Aristocrate"
+    ],
+    "relationLabels": {
+      "npc-6401": null,
+      "boss-107": null
+    }
+  },
+  "boss-4967": {
+    "faction": "Chevaliers du Ciel · Championne de Jiva",
+    "origin": "Bonta, la Cité Blanche",
+    "firstAppearance": "Gardienne de la lance Noa",
+    "traits": [
+      "Sentinelle",
+      "Rigoureuse",
+      "Éternelle"
+    ]
+  },
+  "boss-5110": {
+    "faction": "Culte interdit",
+    "origin": "Épaves Silencieuses",
+    "firstAppearance": "Ancien amant de Mériana",
+    "traits": [
+      "Osamodas renégat",
+      "Sorcier",
+      "Assoiffé de pouvoir"
+    ],
+    "relationLabels": {
+      "boss-5100": "Ressuscité comme lui par Raval en 647"
+    }
+  },
+  "boss-5100": {
+    "faction": "Protecteurs des Mois (première génération)",
+    "origin": "Mois de Javian",
+    "firstAppearance": "Tué par Djaul en l'an 11",
+    "traits": [
+      "Iop",
+      "Protecteur déchu",
+      "Réanimé"
+    ]
+  },
+  "boss-5319": {
+    "faction": "Clan Martegel",
+    "origin": "Royaume souterrain des Nimbos",
+    "traits": [
+      "Roi",
+      "Forgeron",
+      "Irascible"
+    ]
+  },
+  "boss-5666": {
+    "faction": "Culte de Kao",
+    "origin": "Île de Pwâk",
+    "traits": [
+      "Prêtresse",
+      "Chocomancienne",
+      "Fervente"
+    ],
+    "relationLabels": {
+      "boss-5664": null,
+      "boss-5653": null
+    }
+  },
+  "boss-5806": {
+    "faction": "Tortues arkélones",
+    "origin": "Île de Crocuzko",
+    "firstAppearance": "Disciple d'Ixchelonia",
+    "traits": [
+      "Tortue",
+      "Doyenne",
+      "Solennelle"
+    ],
+    "relationLabels": {
+      "boss-5819": null,
+      "boss-5823": null
+    }
+  },
+  "boss-6026": {
+    "faction": "Cavaliers de l'Éliocalypse",
+    "origin": "Royaume de Corruption",
+    "traits": [
+      "Cavalier",
+      "Putride",
+      "Parasite"
+    ]
+  },
+  "boss-5955": {
+    "faction": "Cavaliers de l'Éliocalypse",
+    "origin": "Galère de Servitude",
+    "traits": [
+      "Cavalier",
+      "Tyran",
+      "Glacial"
+    ]
+  },
+  "boss-5990": {
+    "faction": "Cavaliers de l'Éliocalypse",
+    "origin": "Désert de Misère",
+    "traits": [
+      "Cavalière",
+      "Méthodique",
+      "Implacable"
+    ]
+  },
+  "boss-6014": {
+    "faction": "Cavaliers de l'Éliocalypse",
+    "origin": "Trône de Sang",
+    "traits": [
+      "Cavalière",
+      "Sanguinaire",
+      "Fureur aveugle"
+    ]
+  },
+  "boss-6654": {
+    "faction": "Ravageurs · Pandamonium",
+    "origin": "Atoll des Possédés",
+    "traits": [
+      "Pandawa",
+      "Chaman",
+      "Possédé"
+    ],
+    "relationLabels": {
+      "boss-6249": null
+    }
+  },
+  "boss-7210": {
+    "faction": "Exilée d'Ephedrya",
+    "origin": "Île d'Ephedrya",
+    "traits": [
+      "Sorcière",
+      "Immortelle",
+      "Vénéneuse"
+    ],
+    "relationLabels": {
+      "npc-2205": null
+    }
+  },
+  "dofus-pourpre": {
+    "relationLabels": {
+      "npc-1901": null
+    }
+  }
+}

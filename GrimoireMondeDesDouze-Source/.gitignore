@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+portraits-unused/
+*.log
+.DS_Store
+Thumbs.db
+
+# Notes et outils de travail locaux, hors dépôt public
+RAPPORT-FICHES.md
+RELEASE-NOTES.md
+ANNONCE.md
+scripts/*
+!scripts/assemble-mac.cjs
+release-prep/
