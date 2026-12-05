@@ -1,7 +1,7 @@
 {
   "name": "grimoire-lore",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Grimoire du Monde des Douze par Rubicon Bwork Mage",
   "author": "Rubicon Bwork Mage",
   "type": "module",
@@ -10,7 +10,7 @@
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "build:exe": "npm run build && electron-builder --win portable",
+    "build:exe": "npm run build && electron-builder --win",
     "build:mac": "npm run build:exe && node scripts/assemble-mac.cjs"
   },
   "build": {
@@ -27,14 +27,19 @@
     "win": {
       "target": [
         {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
           "target": "portable",
           "arch": [
             "x64"
           ]
         }
       ],
-      "icon": "build/icon.ico",
-      "artifactName": "Grimoire-du-Monde-des-Douze.exe"
+      "icon": "build/icon.ico"
     },
     "electronFuses": {
       "runAsNode": false,
@@ -43,6 +48,18 @@
       "enableNodeCliInspectArguments": false,
       "enableEmbeddedAsarIntegrityValidation": true,
       "onlyLoadAppFromAsar": true
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "artifactName": "Grimoire-du-Monde-des-Douze-Setup.exe",
+      "uninstallDisplayName": "${productName}",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Grimoire du Monde des Douze"
+    },
+    "portable": {
+      "artifactName": "Grimoire-du-Monde-des-Douze.exe"
     }
   },
   "devDependencies": {

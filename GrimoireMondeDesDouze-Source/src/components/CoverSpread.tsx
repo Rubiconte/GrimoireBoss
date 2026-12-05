@@ -383,8 +383,8 @@ export const CoverSpread: React.FC<CoverSpreadProps> = ({
                   ont pondus, des grandes figures qui traversent nos époques et
                   des gardiens qui tiennent encore leurs bastions. Les chapitres
                   les plus sensibles restent fermés tant que vous ne choisissez
-                  pas de les lire. Merci aux contributeurs du Wiki, sans qui ce
-                  grimoire n’existerait pas.
+                  pas de les lire. Merci aux scribes qui ont tenu les archives
+                  avant moi, sans qui ce grimoire n’existerait pas.
                 </p>
               </div>
 

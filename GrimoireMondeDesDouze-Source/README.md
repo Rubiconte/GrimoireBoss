@@ -12,6 +12,7 @@ Le grimoire se lit aussi dans le navigateur, sans rien installer : [version web]
 
 | Système | Fichier | Lancement |
 |---|---|---|
+| Windows 10/11 (64 bits) | `Grimoire-du-Monde-des-Douze-Setup.exe` | Double-cliquer. Installe pour votre compte, sans droits administrateur. |
 | Windows 10/11 (64 bits) | `Grimoire-du-Monde-des-Douze.exe` | Double-cliquer. Version portable, rien à installer. |
 | macOS, puces Apple (M1 à M4) | `Grimoire-du-Monde-des-Douze-mac-arm64.zip` | Décompresser, puis glisser l'app dans Applications. |
 | macOS, Mac Intel | `Grimoire-du-Monde-des-Douze-mac-x64.zip` | Décompresser, puis glisser l'app dans Applications. |
@@ -46,7 +47,7 @@ Il faut Node.js 20 ou plus récent.
 npm install
 npm run dev          # version de développement dans le navigateur
 npm run build        # version web : dossier dist/, à servir tel quel
-npm run build:exe    # Windows : release/Grimoire-du-Monde-des-Douze.exe
+npm run build:exe    # Windows : release/Grimoire-du-Monde-des-Douze-Setup.exe et la version portable
 npm run build:mac    # macOS, depuis Windows : release/Grimoire-du-Monde-des-Douze-mac-*.zip
 ```
 
