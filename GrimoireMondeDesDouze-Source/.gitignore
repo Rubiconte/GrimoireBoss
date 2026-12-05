@@ -13,3 +13,7 @@ ANNONCE.md
 scripts/*
 !scripts/assemble-mac.cjs
 release-prep/
+
+# Réglages locaux de Claude Code
+.claude/
+release-tmp/

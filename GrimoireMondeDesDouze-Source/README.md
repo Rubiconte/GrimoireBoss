@@ -4,6 +4,10 @@
 
 Un grimoire à feuilleter sur l'histoire du Monde des Douze : les Dofus et les dragons qui les ont pondus, les héros, les tyrans, les gardiens des donjons, le Panthéon et les factions, une chronologie et une bibliothèque de manuscrits.
 
+## Lire en ligne
+
+Le grimoire se lit aussi dans le navigateur, sans rien installer : [version web](https://rubiconte.github.io/GrimoireBoss/GrimoireMondeDesDouze-Source/web/).
+
 ## Télécharger
 
 | Système | Fichier | Lancement |
@@ -41,6 +45,7 @@ Il faut Node.js 20 ou plus récent.
 ```sh
 npm install
 npm run dev          # version de développement dans le navigateur
+npm run build        # version web : dossier dist/, à servir tel quel
 npm run build:exe    # Windows : release/Grimoire-du-Monde-des-Douze.exe
 npm run build:mac    # macOS, depuis Windows : release/Grimoire-du-Monde-des-Douze-mac-*.zip
 ```

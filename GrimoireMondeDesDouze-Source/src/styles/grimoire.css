@@ -1664,3 +1664,43 @@ img.ribbon-tab-avatar[src*="/art-"] {
 .book-toc-lines.book-toc-compact .book-toc-line {
   padding: 3px 2px;
 }
+
+/* ===== WEB VERSION: the desktop layout on a fixed stage, scaled to the window ===== */
+/* Phones and small tablets keep the one-column layout above. */
+@media (min-width: 961px) {
+  .is-web body {
+    overflow: hidden;
+  }
+
+  .is-web #root {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .is-web .app-stage {
+    zoom: var(--web-zoom, 1);
+    flex: none;
+    width: 1240px;
+    height: 800px;
+    min-height: 0;
+    padding: 20px 24px 30px;
+    justify-content: flex-start;
+  }
+
+  .is-web .book-spread,
+  .is-web .book-page {
+    min-height: 696px;
+    height: 696px;
+  }
+
+  /* The lightbox sits inside the scaled stage: size it back to the whole window. */
+  .is-web .modal-backdrop {
+    inset: auto;
+    top: 0;
+    left: 0;
+    width: calc(100vw / var(--web-zoom, 1));
+    height: calc(100vh / var(--web-zoom, 1));
+  }
+}
