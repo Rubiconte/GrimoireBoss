@@ -114,6 +114,16 @@ export const CHRONOLOGY_EVENTS: TimelineEvent[] = [
     linkedNames: ['Draconiros', 'Dofus du Cauchemar', 'Servitude', 'Dofus Sylvestre', 'Daimya Hikomi'],
   },
   {
+    id: 'chr-la-source',
+    era: 'modern',
+    date: 'MàJ 3.8',
+    title: 'La Source & l’Éveil des Bellaphones',
+    description:
+      "La Source, berceau des six Dofus Primordiaux, s'ouvre à nouveau tandis que renaissent les Bellaphones. Révélée par les cinq barrages élémentaires de Guira, Elil, Ninma, Eresh et Utu, la rancœur de leur aînée Tiama — qui manipule Zuhul le Gardien pour venger la mort d'Aguabrial — est brisée avec l'aide des esprits des Sœurs et de Ninartu, avant qu'un nouveau gardien ne soit choisi.",
+    isSpoiler: true,
+    linkedNames: ['Les Bellaphones', 'Tiama', 'Dame du Lac', 'Ninartu', 'Zuhul le Gardien', 'Aguabrial'],
+  },
+  {
     id: 'chr-ogrest',
     era: 'modern',
     date: 'Ans 666–789',

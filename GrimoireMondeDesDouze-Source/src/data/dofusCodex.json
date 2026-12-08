@@ -11283,6 +11283,694 @@
         "Monde des Douze"
       ],
       "chroniclerNote": "Note en marge : Enfermer des enfants dans des livres pour les envoyer dans le Plan Astral : en tant qu'auteur de grimoire, je trouve ça fascinant mais très peu déontologique."
+    },
+    {
+      "id": "boss-8378",
+      "category": "boss",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 200,
+      "name": "Tiama",
+      "epithet": "Doyenne des Bellaphones (Lignée Turquoise)",
+      "portrait": "./img/db/boss-8378.png",
+      "fallbackPortrait": "./img/db/boss-8378.png",
+      "faction": "La Source",
+      "origin": "La Source — Échos Hiératiques & Pinacle du Temple",
+      "dungeon": "Échos Hiératiques",
+      "dungeonLevel": "Niv. 200",
+      "status": "vivant",
+      "role": "Antagoniste",
+      "firstAppearance": "La fureur de la protectrice (3.8)",
+      "quote": "« La mort ne m'éloignera pas de l'endroit qui m'a vue naître... Je suis liée à la Source pour toujours... Tout comme mes sœurs ! »",
+      "summary": "Aînée des Six Sœurs Primordiales et doyenne de la lignée turquoise, Tiama fut brisée par la mort d'Aguabrial. Consumée par une soif de vengeance « que tous les océans n'auraient pu étancher », elle manipule les aventuriers dès son réveil pour qu'ils brisent les cinq barrages élémentaires érigés par ses sœurs (Pourpre, Émeraude, Ocre, Ébène et Ivoire).\n\nUne fois Zuhul le Gardien libéré et repris sous son contrôle, Tiama trahit les héros et se retranche dans son domaine des profondeurs. Même vaincue au Pinacle du Temple avec l'aide des esprits de ses cinq sœurs, elle jure une haine éternelle aux Dixiens et à celles qu'elle accuse de l'avoir trahie.",
+      "storyEntries": [
+        {
+          "id": "bio-boss-8378-0",
+          "chapter": "MàJ 3.8 • La fureur de la protectrice",
+          "title": "Le Réveil de la Doyenne",
+          "description": "Sortie de sa torpeur millénaire au cœur du sanctuaire turquoise, Tiama prétend vouloir purifier Zuhul le Gardien et envoie les aventuriers briser les barrages de ses cinq sœurs.",
+          "unlockLevel": 40
+        },
+        {
+          "id": "bio-boss-8378-1",
+          "chapter": "MàJ 3.8 • La mémoire de l'eau",
+          "title": "La Trahison du Pinacle",
+          "description": "Une fois le barrage ivoire tombé, Tiama révèle son vrai visage : elle reprend le contrôle de Zuhul et s'enferme dans son domaine. Les cinq sœurs sacrifient leurs dernières forces spirituelles dans le cœur du golem turquoise pour permettre aux héros de briser ses barrières.",
+          "unlockLevel": 200
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "boss-8427",
+          "label": "Gardien-bourreau sous son contrôle",
+          "kind": "ally"
+        },
+        {
+          "targetId": "npc-8098",
+          "label": "Sœur cadette (Utu la Juge)",
+          "kind": "enemy"
+        },
+        {
+          "targetId": "npc-8094",
+          "label": "Sœur cadette (Guira la Protectrice)",
+          "kind": "enemy"
+        },
+        {
+          "targetId": "npc-8120",
+          "label": "Descendant de sa sœur Ninma",
+          "kind": "rival"
+        }
+      ],
+      "traits": [
+        "Lignée Turquoise",
+        "Doyenne",
+        "Vengeance"
+      ],
+      "chroniclerNote": "Ses derniers mots maudissent les Dixiens et ses sœurs ; liée à La Source par-delà la mort, elle refuse tout repos."
+    },
+    {
+      "id": "boss-8383",
+      "category": "boss",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 200,
+      "name": "Colère de la Protectrice",
+      "epithet": "Écho Ardent de Guira (Lignée Pourpre)",
+      "portrait": "./img/db/boss-8383.png",
+      "fallbackPortrait": "./img/db/boss-8383.png",
+      "faction": "La Source",
+      "origin": "Arène Vitrifiée — Barrage Pourpre",
+      "dungeon": "Arène Vitrifiée",
+      "dungeonLevel": "Niv. 200",
+      "status": "vivant",
+      "role": "Boss de Donjon",
+      "firstAppearance": "La fureur de la protectrice (3.8)",
+      "quote": "« Le barrage pourpre tient encore — et la fureur de la Protectrice brûle au cœur de l’Arène Vitrifiée. »",
+      "summary": "Incarnation de la colère laissée par Guira la Protectrice au cœur de l'Arène Vitrifiée, gardienne millénaire du barrage pourpre lié à Ignemikhal. C'est le premier verrou élémentaire que les aventuriers doivent briser à La Source.",
+      "storyEntries": [
+        {
+          "id": "bio-boss-8383-0",
+          "chapter": "MàJ 3.8 • La fureur de la protectrice",
+          "title": "Le Barrage Pourpre",
+          "description": "En triomphant de la Colère de la Protectrice dans l'Arène Vitrifiée, le barrage pourpre cède et l'esprit de Guira se révèle devant ses débris.",
+          "unlockLevel": 200
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "npc-8094",
+          "label": "Écho émotionnel de Guira",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Barrage dressé contre Tiama",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Lignée Pourpre",
+        "Arène Vitrifiée",
+        "Boss de Donjon"
+      ],
+      "chroniclerNote": "Premier des cinq échos émotionnels affrontés dans La Source (mode Aventure puis mode Avancé niv. 200)."
+    },
+    {
+      "id": "boss-8426",
+      "category": "boss",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 200,
+      "name": "Mélancolie de la Vagabonde",
+      "epithet": "Écho Errant d'Elil (Lignée Émeraude)",
+      "portrait": "./img/db/boss-8426.png",
+      "fallbackPortrait": "./img/db/boss-8426.png",
+      "faction": "La Source",
+      "origin": "Cachette du Vent Voyageur — Barrage Émeraude",
+      "dungeon": "Cachette du Vent Voyageur",
+      "dungeonLevel": "Niv. 200",
+      "status": "vivant",
+      "role": "Boss de Donjon",
+      "firstAppearance": "Un vent de liberté (3.8)",
+      "quote": "« Le barrage pourpre ayant été détruit, l’émeraude est le prochain : la cachette d’Elil garde son cœur dans le vent. »",
+      "summary": "Manifestation de la mélancolie d'Elil la Vagabonde, recluse dans la Cachette du Vent Voyageur sur le Mont Émeraude. Elle veille sur le cœur nécessaire pour briser le barrage émeraude, lié au dragon Aerafal.",
+      "storyEntries": [
+        {
+          "id": "bio-boss-8426-0",
+          "chapter": "MàJ 3.8 • Un vent de liberté",
+          "title": "Le Barrage Émeraude",
+          "description": "Après la chute du barrage pourpre, les héros explorent la Cachette du Vent Voyageur pour affronter la Mélancolie de la Vagabonde et libérer l'esprit enchaîné d'Elil.",
+          "unlockLevel": 200
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "npc-8095",
+          "label": "Écho émotionnel d'Elil",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Barrage dressé contre Tiama",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Lignée Émeraude",
+        "Cachette du Vent Voyageur",
+        "Boss de Donjon"
+      ],
+      "chroniclerNote": "Deuxième écho de La Source, associé aux vents d'Aerafal."
+    },
+    {
+      "id": "boss-8421",
+      "category": "boss",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 200,
+      "name": "Fardeau de l'Historienne",
+      "epithet": "Écho Pesant de Ninma (Lignée Ocre)",
+      "portrait": "./img/db/boss-8421.png",
+      "fallbackPortrait": "./img/db/boss-8421.png",
+      "faction": "La Source",
+      "origin": "Archives d'Écorce — Barrage Ocre",
+      "dungeon": "Archives d'Écorce",
+      "dungeonLevel": "Niv. 200",
+      "status": "vivant",
+      "role": "Boss de Donjon",
+      "firstAppearance": "En quête de ses racines (3.8)",
+      "quote": "« Les secrets des Archives d’Écorce pèsent sur quiconque ose remonter aux racines de La Source. »",
+      "summary": "Écho du fardeau porté par Ninma l'Historienne dans les Archives d'Écorce. Sa défaite brise le barrage ocre (lié à Terrakourial) et ouvre l'accès au déchiffrement de l'écriture antique Bellaphone grâce à son descendant Ninartu.",
+      "storyEntries": [
+        {
+          "id": "bio-boss-8421-0",
+          "chapter": "MàJ 3.8 • En quête de ses racines",
+          "title": "Le Barrage Ocre",
+          "description": "Au fond des Archives d'Écorce, le Fardeau de l'Historienne garde la mémoire de Ninma et la clé des inscriptions antiques de La Source.",
+          "unlockLevel": 200
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "npc-8096",
+          "label": "Écho émotionnel de Ninma",
+          "kind": "ally"
+        },
+        {
+          "targetId": "npc-8120",
+          "label": "Lignée de Ninartu",
+          "kind": "ally"
+        }
+      ],
+      "traits": [
+        "Lignée Ocre",
+        "Archives d'Écorce",
+        "Boss de Donjon"
+      ],
+      "chroniclerNote": "Troisième écho de La Source, lié à Terrakourial et aux archives gravées dans l'écorce."
+    },
+    {
+      "id": "boss-8394",
+      "category": "boss",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 200,
+      "name": "Amertume de la Psychopompe",
+      "epithet": "Écho Sombre d'Eresh (Lignée Ébène)",
+      "portrait": "./img/db/boss-8394.png",
+      "fallbackPortrait": "./img/db/boss-8394.png",
+      "faction": "La Source",
+      "origin": "Puits des Ombrâmes — Nécropole Ébène",
+      "dungeon": "Puits des Ombrâmes",
+      "dungeonLevel": "Niv. 200",
+      "status": "vivant",
+      "role": "Boss de Donjon",
+      "firstAppearance": "Les fleurs du mal (3.8)",
+      "quote": "« Dans les profondeurs du Puits des Ombrâmes, l’amertume de la Nécropole Ébène ne s’efface jamais. »",
+      "summary": "Manifestation de l'amertume d'Eresh la Psychopompe au fond du Puits des Ombrâmes, dans la Nécropole Ébène. Ce gardien aux neuf sorts protège le barrage ébène, lié au dragon Grougalorasalar.",
+      "storyEntries": [
+        {
+          "id": "bio-boss-8394-0",
+          "chapter": "MàJ 3.8 • Les fleurs du mal",
+          "title": "Le Barrage Ébène",
+          "description": "Grâce au déchiffrement de l'écriture Bellaphone, les héros percent les secrets de la Nécropole Ébène et affrontent l'Amertume de la Psychopompe.",
+          "unlockLevel": 200
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "npc-8097",
+          "label": "Écho émotionnel d'Eresh",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Barrage dressé contre Tiama",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Lignée Ébène",
+        "Puits des Ombrâmes",
+        "Boss de Donjon"
+      ],
+      "chroniclerNote": "Quatrième écho de La Source, gardien de la Nécropole Ébène."
+    },
+    {
+      "id": "boss-8416",
+      "category": "boss",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 200,
+      "name": "Déni de la Juge",
+      "epithet": "Écho Inflexible d'Utu (Lignée Ivoire)",
+      "portrait": "./img/db/boss-8416.png",
+      "fallbackPortrait": "./img/db/boss-8416.png",
+      "faction": "La Source",
+      "origin": "Ordalie des Justes — Tour d'Ivoire",
+      "dungeon": "Ordalie des Justes",
+      "dungeonLevel": "Niv. 200",
+      "status": "vivant",
+      "role": "Boss de Donjon",
+      "firstAppearance": "La justice est aveugle (3.8)",
+      "quote": "« La justice est aveugle : briser le barrage ivoire lèvera le dernier verrou du gardien. »",
+      "summary": "Manifestation du déni d'Utu la Juge au sommet de l'Ordalie des Justes, dans la Tour d'Ivoire. Dernier des cinq barrages élémentaires (lié à Dardondakal), sa destruction lève l'ultime sceau qui retenait Zuhul le Gardien.",
+      "storyEntries": [
+        {
+          "id": "bio-boss-8416-0",
+          "chapter": "MàJ 3.8 • La justice est aveugle",
+          "title": "Le Barrage Ivoire",
+          "description": "En brisant le Déni de la Juge, les aventuriers croient achever la purification du gardien — mais déclenchent sans le savoir le plan de vengeance de Tiama.",
+          "unlockLevel": 200
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "npc-8098",
+          "label": "Écho émotionnel d'Utu",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Dernier barrage contre Tiama",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Lignée Ivoire",
+        "Ordalie des Justes",
+        "Boss de Donjon"
+      ],
+      "chroniclerNote": "Cinquième et dernier écho de La Source, avant la révélation de la trahison de Tiama."
+    },
+    {
+      "id": "boss-8427",
+      "category": "boss",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 20,
+      "name": "Zuhul le Gardien",
+      "epithet": "Colosse Bourreau de La Source",
+      "portrait": "./img/db/boss-8427.png",
+      "fallbackPortrait": "./img/db/boss-8427.png",
+      "faction": "La Source",
+      "origin": "La Source",
+      "dungeon": "Temple Bellaphone",
+      "dungeonLevel": "Niv. 20",
+      "status": "vivant",
+      "role": "Boss de Donjon",
+      "firstAppearance": "La justice est aveugle (3.8)",
+      "quote": "« Le gardien de la Source... n'est en réalité... qu'un bourreau... » — Esprit d'Utu",
+      "summary": "Créature titanesque chargée de veiller sur La Source, Zuhul est en réalité un bourreau impossible à détruire tant qu'il puise dans la puissance de La Source. Les cinq sœurs cadettes avaient érigé leurs barrages pour le contenir ; une fois les sceaux brisés, Tiama en reprend le contrôle avant que les héros ne le neutralisent partiellement et ne cherchent un nouveau gardien.",
+      "storyEntries": [
+        {
+          "id": "bio-boss-8427-0",
+          "chapter": "MàJ 3.8 • La mémoire de l'eau",
+          "title": "Le Véritable Rôle de Zuhul",
+          "description": "Eresh et Utu révèlent que Zuhul ne peut être détruit : le neutraliser prive toutefois le colosse d'une fraction de son pouvoir, permettant d'affronter Tiama puis de désigner un nouveau gardien.",
+          "unlockLevel": 20
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "boss-8378",
+          "label": "Repris sous le contrôle de Tiama",
+          "kind": "ally"
+        },
+        {
+          "targetId": "npc-8097",
+          "label": "Contenu par Eresh et ses sœurs",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Gardien",
+        "Indestructible",
+        "La Source"
+      ],
+      "chroniclerNote": "Après sa mise hors d'état de nuire, la quête « Le nouveau gardien » mène les héros auprès des dragons pour lui trouver un successeur."
+    },
+    {
+      "id": "npc-8043",
+      "category": "quete",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 1,
+      "name": "Dame du Lac",
+      "epithet": "Guide des Jeunes Bellaphones",
+      "portrait": "./img/db/npc-8043.png",
+      "fallbackPortrait": "./img/db/npc-8043.png",
+      "faction": "Les Bellaphones",
+      "origin": "Temple des Dragons Primordiaux",
+      "status": "vivant",
+      "role": "Mentor",
+      "firstAppearance": "Dévotion aux dragons primordiaux (3.8)",
+      "quote": "« Je suis née d'une coquille turquoise, mais c'est Dardondakal qui a souhaité ma présence ici. »",
+      "summary": "Bellaphone née d'une coquille turquoise, la Dame du Lac accueille les nouveaux disciples au temple consacré aux Dragons Primordiaux. C'est Dardondakal lui-même qui a souhaité sa présence afin de guider les jeunes Bellaphones sur des chemins ouverts à la complexité du Monde des Douze.\n\nElle veille sur le renouveau de son peuple après des millénaires d'oubli, oriente les aventuriers porteurs de l'aura des Dofus vers les épreuves de Mirédo Peule, la Forêt Maléfique ou le Domaine des Dieux face aux Trépamorts.",
+      "storyEntries": [
+        {
+          "id": "bio-npc-8043-0",
+          "chapter": "MàJ 3.8 • Dévotion aux dragons primordiaux",
+          "title": "La Voix du Temple",
+          "description": "Au temple des Dragons Primordiaux, elle remet aux initiés l'enseignement des Six Dragons et les prépare à parcourir le Monde des Douze malgré la perte de la mémoire ancienne de leur peuple.",
+          "unlockLevel": 1
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "fac-bellaphones",
+          "label": "Guide du peuple Bellaphone",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Issue de la même lignée turquoise",
+          "kind": "neutral"
+        }
+      ],
+      "traits": [
+        "Lignée Turquoise",
+        "Mentor",
+        "Mandatée par Dardondakal"
+      ],
+      "chroniclerNote": "Elle perçoit l'aura invisible des Dofus autour des aventuriers étrangers et leur ouvre librement le temple."
+    },
+    {
+      "id": "npc-8120",
+      "category": "quete",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 40,
+      "name": "Ninartu",
+      "epithet": "Héraut des Dragons & Descendant de Ninma",
+      "portrait": "./img/db/npc-8120.png",
+      "fallbackPortrait": "./img/db/fac-bellaphones.png",
+      "faction": "Les Bellaphones",
+      "origin": "La Source (Lignée de Ninma)",
+      "status": "vivant",
+      "role": "Allié",
+      "firstAppearance": "En quête de ses racines (3.8)",
+      "quote": "« J'ai toujours su que j'avais un lien avec les dragons, c'est pour cela que je suis devenu l'un de leurs hérauts. La voix me dit que je suis un Bellaphone. »",
+      "summary": "Ancien héraut des dragons attiré par l'ouverture du portail de La Source, Ninartu entend dans son esprit la voix de son aïeule Ninma l'Historienne. Il découvre ainsi sa véritable nature de Bellaphone, né d'une lignée issue d'un interdit bravé autrefois par Ninma envers les Dixiens.\n\nÉrudit capable de transcrire les stèles antiques sur une tablette magique, il permet aux aventuriers de déchiffrer l'écriture Bellaphone dans la Nécropole Ébène, puis ose confronter directement Tiama (aux côtés de Maître Joris) pour comprendre ce qu'elle reproche à son ancêtre.",
+      "storyEntries": [
+        {
+          "id": "bio-npc-8120-0",
+          "chapter": "MàJ 3.8 • En quête de ses racines",
+          "title": "La Stèle Noire et l'Écriture Antique",
+          "description": "Devant la stèle gravée en dixien et en bellaphone, Ninartu fabrique une tablette de traduction qui ouvre aux héros les secrets de la Nécropole Ébène.",
+          "unlockLevel": 40
+        },
+        {
+          "id": "bio-npc-8120-1",
+          "chapter": "MàJ 3.8 • Face à la Doyenne",
+          "title": "Le Face-à-Face avec Tiama",
+          "description": "Sans chercher la vengeance mais la vérité, Ninartu salue Tiama et défend la mémoire de Ninma, rappelant que ce ne sont pas les Dixiens qui ont causé la chute des Bellaphones.",
+          "unlockLevel": 100
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "npc-8096",
+          "label": "Lointain descendant de Ninma",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Confronte Tiama sur le passé de Ninma",
+          "kind": "rival"
+        },
+        {
+          "targetId": "fac-bellaphones",
+          "label": "Érudit de l'écriture antique Bellaphone",
+          "kind": "ally"
+        }
+      ],
+      "traits": [
+        "Héraut des dragons",
+        "Lignée Ocre",
+        "Érudit"
+      ],
+      "chroniclerNote": "Il adopte fièrement le nom de Ninartu murmuré par son ancêtre Ninma et collabore avec Maître Joris."
+    },
+    {
+      "id": "npc-8094",
+      "category": "quete",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 40,
+      "name": "Guira, la Protectrice",
+      "epithet": "Sœur Primordiale de la Lignée Pourpre",
+      "portrait": "./img/db/npc-8094.png",
+      "fallbackPortrait": "./img/db/npc-8094.png",
+      "faction": "Les Bellaphones",
+      "origin": "Arène Vitrifiée (La Source)",
+      "status": "mort",
+      "role": "Allié",
+      "firstAppearance": "La fureur de la protectrice (3.8)",
+      "quote": "« Même devant les débris de son barrage, Guira contient sa fureur pour confier son énergie spirituelle aux héros. »",
+      "summary": "L'une des Six Sœurs Primordiales, gardienne du barrage pourpre lié à Ignemikhal. Son esprit, consumé par une colère froide qui luit comme des braises, veille depuis des millénaires sur l'Arène Vitrifiée avant de joindre ses dernières forces spirituelles à celles de ses sœurs pour briser les barrières de Tiama.",
+      "storyEntries": [
+        {
+          "id": "bio-npc-8094-0",
+          "chapter": "MàJ 3.8 • La mémoire de l'eau",
+          "title": "Le Sacrifice des Braises",
+          "description": "Bien que son barrage ait été détruit, l'esprit de Guira domine sa fureur et offre son énergie spirituelle pour aider les héros à atteindre Tiama.",
+          "unlockLevel": 40
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "boss-8383",
+          "label": "Son écho dans l'Arène Vitrifiée",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Sœur aînée qu'elle a tenté de contenir",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Sœur Primordiale",
+        "Lignée Pourpre",
+        "Esprit"
+      ],
+      "chroniclerNote": "La guerrière Bédicée l'indomptable fut saluée comme la digne héritière de la Protectrice."
+    },
+    {
+      "id": "npc-8095",
+      "category": "quete",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 40,
+      "name": "Elil, la Vagabonde",
+      "epithet": "Sœur Primordiale de la Lignée Émeraude",
+      "portrait": "./img/db/npc-8095.png",
+      "fallbackPortrait": "./img/db/npc-8095.png",
+      "faction": "Les Bellaphones",
+      "origin": "Cachette du Vent Voyageur (La Source)",
+      "status": "mort",
+      "role": "Allié",
+      "firstAppearance": "Un vent de liberté (3.8)",
+      "quote": "« Enchaînée dans son regret, Elil rassemble les lambeaux de sa conscience pour briser les barrières de Tiama. »",
+      "summary": "Sœur Primordiale de la lignée émeraude liée à Aerafal, gardienne de la Cachette du Vent Voyageur. Enchaînée dans son regret, son esprit vacillant sous la brise s'unit finalement à Guira, Ninma, Eresh et Utu pour contrer la folie de Tiama.",
+      "storyEntries": [
+        {
+          "id": "bio-npc-8095-0",
+          "chapter": "MàJ 3.8 • Un vent de liberté",
+          "title": "Les Chaînes du Vent",
+          "description": "Après la chute du barrage émeraude, Elil rassemble les lambeaux de sa conscience et confie son énergie aux héros face à Tiama.",
+          "unlockLevel": 40
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "boss-8426",
+          "label": "Son écho dans la Cachette",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Sœur aînée qu'elle a tenté de contenir",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Sœur Primordiale",
+        "Lignée Émeraude",
+        "Esprit"
+      ],
+      "chroniclerNote": "Retenue à La Source par la volonté de Tiama, elle aspire à retrouver la liberté des vents."
+    },
+    {
+      "id": "npc-8096",
+      "category": "quete",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 40,
+      "name": "Ninma, l'Historienne",
+      "epithet": "Sœur Primordiale de la Lignée Ocre",
+      "portrait": "./img/db/npc-8096.png",
+      "fallbackPortrait": "./img/db/npc-8096.png",
+      "faction": "Les Bellaphones",
+      "origin": "Archives d'Écorce (La Source)",
+      "status": "mort",
+      "role": "Allié",
+      "firstAppearance": "En quête de ses racines (3.8)",
+      "quote": "« ... Ni... nar... tu... »",
+      "summary": "Sœur Primordiale de la lignée ocre liée à Terrakourial et gardienne des Archives d'Écorce. Elle brava autrefois un interdit en donnant naissance à une descendance parmi les Dixiens — dont est issu Ninartu, qu'elle appelle encore dans un souffle maternel avant de se fondre dans la terre de la berge.",
+      "storyEntries": [
+        {
+          "id": "bio-npc-8096-0",
+          "chapter": "MàJ 3.8 • En quête de ses racines",
+          "title": "L'Appel à Ninartu",
+          "description": "Dans un geste de mère berçant son enfant, l'esprit de Ninma murmure le nom de Ninartu et lègue son savoir gravé dans les Archives d'Écorce.",
+          "unlockLevel": 40
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "npc-8120",
+          "label": "Aïeule de Ninartu",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8421",
+          "label": "Son écho dans les Archives d'Écorce",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Condamnée par Tiama pour avoir bravé l'interdit",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Sœur Primordiale",
+        "Lignée Ocre",
+        "Esprit"
+      ],
+      "chroniclerNote": "Ses gestes maternels et son dernier sourire témoignent que sa lignée lui a survécu hors de La Source."
+    },
+    {
+      "id": "npc-8097",
+      "category": "quete",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 40,
+      "name": "Eresh, la Psychopompe",
+      "epithet": "Sœur Primordiale de la Lignée Ébène",
+      "portrait": "./img/db/npc-8097.png",
+      "fallbackPortrait": "./img/db/npc-8097.png",
+      "faction": "Les Bellaphones",
+      "origin": "Puits des Ombrâmes (Nécropole Ébène)",
+      "status": "mort",
+      "role": "Allié",
+      "firstAppearance": "Les fleurs du mal (3.8)",
+      "quote": "« Vous êtes parvenus à neutraliser Zuhul. Je salue cet exploit. Hélas, ce ne sera pas suffisant. »",
+      "summary": "Sœur Primordiale de la lignée ébène liée à Grougalorasalar, gardienne silencieuse du Puits des Ombrâmes et de la Nécropole Ébène. D'une froideur de croque-mort mais lucide jusqu'au bout, c'est elle qui avertit les héros que Zuhul le Gardien est indestructible tant que Tiama puise dans La Source.",
+      "storyEntries": [
+        {
+          "id": "bio-npc-8097-0",
+          "chapter": "MàJ 3.8 • Les fleurs du mal",
+          "title": "L'Avertissement de la Nécropole",
+          "description": "Articulant ses mots comme gravés dans le marbre, Eresh salue la neutralisation de Zuhul et pousse les héros à affronter directement la volonté de Tiama.",
+          "unlockLevel": 40
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "boss-8394",
+          "label": "Son écho dans le Puits des Ombrâmes",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8427",
+          "label": "Met en garde contre Zuhul",
+          "kind": "enemy"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Sœur aînée qu'elle combat en esprit",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Sœur Primordiale",
+        "Lignée Ébène",
+        "Esprit"
+      ],
+      "chroniclerNote": "Elle ancre volontairement son esprit dans les ténèbres de La Source le temps d'aider à arrêter Tiama."
+    },
+    {
+      "id": "npc-8098",
+      "category": "quete",
+      "alsoInQuests": true,
+      "arc": "La Source (3.8)",
+      "levelNumber": 40,
+      "name": "Utu, la Juge",
+      "epithet": "Sœur Primordiale de la Lignée Ivoire",
+      "portrait": "./img/db/npc-8098.png",
+      "fallbackPortrait": "./img/db/npc-8098.png",
+      "faction": "Les Bellaphones",
+      "origin": "Ordalie des Justes (Tour d'Ivoire)",
+      "status": "mort",
+      "role": "Allié",
+      "firstAppearance": "La justice est aveugle (3.8)",
+      "quote": "« La mort d'Aguabrial a nourri une soif de vengeance que tous les océans n'auraient pu étancher... »",
+      "summary": "Sœur Primordiale de la lignée ivoire liée à Dardondakal et gardienne de l'Ordalie des Justes. Aux pupilles d'un gris uniforme, c'est elle qui révèle la vérité sur la folie de Tiama, sur la nature de bourreau de Zuhul, et qui coordonne le sacrifice final des cinq sœurs pour sceller leur énergie dans le cœur du golem turquoise.",
+      "storyEntries": [
+        {
+          "id": "bio-npc-8098-0",
+          "chapter": "MàJ 3.8 • La mémoire de l'eau",
+          "title": "Le Verdict de la Juge",
+          "description": "Utu révèle que Tiama a repris le contrôle de Zuhul, puis unit les dernières forces spirituelles des cinq sœurs dans les éclats de coquille pour briser les barrières de leur aînée.",
+          "unlockLevel": 40
+        }
+      ],
+      "relations": [
+        {
+          "targetId": "boss-8416",
+          "label": "Son écho dans l'Ordalie des Justes",
+          "kind": "ally"
+        },
+        {
+          "targetId": "boss-8378",
+          "label": "Dévoile la trahison de son aînée",
+          "kind": "enemy"
+        },
+        {
+          "targetId": "boss-8427",
+          "label": "Dénonce Zuhul comme bourreau",
+          "kind": "enemy"
+        }
+      ],
+      "traits": [
+        "Sœur Primordiale",
+        "Lignée Ivoire",
+        "Esprit"
+      ],
+      "chroniclerNote": "La poétesse Nadehuena la tisseuse de mots était comparée pour sa sagacité à la Grande Juge en personne."
     }
   ]
 }

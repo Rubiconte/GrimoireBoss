@@ -1540,5 +1540,47 @@
     "danger": "Poison Terre permanent à chaque début de tour sur chaque joueur (zone 2 cases). Glyphe des Fontaines : dégâts Eau + -100 Puissance. Retrait PM = attire de 4 cases ; retrait PA = +4 PA aux alliés.",
     "control": "Espacez vos alliés (>2 cases) et restez loin des Fontaines (elle n'a pas de frappe directe). Désenvoûtez ses boucliers/réductions, tapez Feu/Eau et bannissez tout retrait PA/PM.",
     "tip": "Zéro retrait PA/PM, gardez >2 cases entre alliés pour le poison et jouez à >5 PO des Fontaines tout en débuffant ses boucliers."
+  },
+  "tiama": {
+    "invul": "Échos Hiératiques (3 salles). Malus -50 % dommages à distance sur toute la map : placez-vous dans un glyphe Écho (posé par les Thalassydres ou en frappant un monstre) pour regagner +50 % dommages à distance.",
+    "danger": "Cycle de 4 tours : T1 Flux (attire 2), T2 Jusant (pousse 2), T3 Reflet (TP début de tour), T4 Remous (échange le plus proche et le plus éloigné). Au tour suivant, chaque Écho explose en croix 1 (+25 % do subis 2T + 20 % PV actuels Eau) et les runes Miroir brisé infligent 10 % PV actuels Eau.",
+    "control": "Ne terminez jamais votre tour en croix de taille 1 autour d'un Écho ni sur une rune Miroir brisé. Anticipez le tour 3 (Reflet) et le tour 4 (Remous) avant de finir votre tour.",
+    "tip": "Modulation spéciale : boss + 4 monstres à 4 joueurs (jusqu'à 9 ennemis en butin 8). Les invocations ne subissent pas le malus distance."
+  },
+  "colere de la protectrice": {
+    "invul": "Arène Vitrifiée (donjon à 3 vagues : T1, T6, T11). Le boss est indéplaçable (0 PM) au fond avec une hitbox rouge multi-cases. Les Charbosaures commencent Éteints (-70 % do subis, 40–70 % résis) : placez-les sur une Braise pour les passer Enflammés (2T, perte de résis mais seuil 1 PV — tuables uniquement Éteints).",
+    "danger": "Dès le T2, la Colère inverse chaque tour l'état Éteint/Enflammé de tous les Charbosaures, et déclenche Brasier Primordial juste avant : 1 200 dégâts Feu à 2 PO de chaque monstre Enflammé. Entrer dans une Braise = 10 % PV actuels Feu.",
+    "control": "Ne restez jamais en ligne (Souffle Pourpre) et tenez-vous à plus de 11 PO (Fournaise) pour ne subir qu'Escarbille. Éloignez-vous des monstres Enflammés avant le tour du boss.",
+    "tip": "Maximisez vos résistances Feu. Les monstres des vagues 2 et 3 arrivent avec -25 % PV mais invulnérables 1 tour."
+  },
+  "amertume de la psychopompe": {
+    "invul": "Puits des Ombrâmes (donjon à 3 vagues : T1, T6, T11 — le boss n'apparaît qu'à la vague 3, sans malus PV sur les vagues 2–3). Pas d'invulnérabilité permanente (invulnérable 1 tour à l'arrivée de vague). 25 % résis partout sauf 0 % Neutre.",
+    "danger": "Résonance des Âmes : quand un Ombrâme (ou le boss) lance ce sort, tous les autres Ombrâmes à la même distance de la cible le lancent aussi ! Amalgâme (glyphe violet à la mort d'un monstre) donne +20 % vita + vol de vie aux monstres qui marchent dessus. Sous Amalgâme, le boss invoque un monstre tous les 3 tours et soigne 2 alliés à PO infinie.",
+    "control": "Marchez sur les glyphes Amalgâme avant les monstres : chaque joueur gagne +2 PA et -55 dommages subis pour tout le combat (non cumulable). Évitez de laisser plusieurs Ombrâmes à la même distance d'un allié.",
+    "tip": "Éliminez les monstres restants avant de focus l'Amertume pour l'empêcher d'utiliser Amalgâme artificiel. Exploitez sa faiblesse Neutre (0 %)."
+  },
+  "deni de la juge": {
+    "invul": "Ordalie des Justes (3 salles). 100 % résistances dans tous les éléments + état Statue (indéplaçable). Frappez les 4 types de Prismantiques pour activer leurs Auras (étoile 2, 2T, suit le mob) : Bleue (Tortivoire), Verte (Albâtrix), Jaune (Marbragon), Rouge (Nacréléon). Réunissez les 4 Auras en même temps sur le Déni pour déclencher Lumière Prismatique : -100 % résistances pendant 2 tours et perte de l'état Statue !",
+    "danger": "Frapper un Prismantique (ou le boss) lui fait utiliser ses PM pour avancer vers l'attaquant puis regagner ses PM de base (1×/tour). Les Auras retirent aussi -50 % résistance élémentaire aux joueurs dedans.",
+    "control": "Un Prismantique qui entre dans l'Aura d'un autre type active automatiquement la sienne. Utilisez les déplacements provoqués par vos attaques pour regrouper les 4 types autour du Déni de la Juge.",
+    "tip": "Une fois en Lumière Prismatique, tous les monstres autour profitent aussi du malus -50 % résis : profitez des 2 tours pour burst le boss."
+  },
+  "fardeau de l'historienne": {
+    "invul": "Archives d'Écorce (3 salles). Invulnérable (seuil à 50 % PV qui change sa forme). À chaque début de tour, il copie la forme (I Coniféroce, II Scorbois, III Dracinaire, IV Troncaille) d'un monstre vivant. S'il partage sa forme avec un autre monstre au début de son tour, il déclenche une Syncrise : si elle touche un joueur ou une invocation, il devient vulnérable 3 tours !",
+    "danger": "Syncrises du boss : I Coniféroce = 1 200 Terre croix 10 ; II Scorbois = 1 200 Air croix diagonale 10 ; III Dracinaire = attire 3 en LDV ; IV Troncaille = échange de place avec le plus proche.",
+    "control": "Une tentative de retrait PA/PM/PO fait avancer un Mandragon dans le cycle I → II → III → IV → I : alignez ainsi la forme d'un monstre sur celle du Fardeau, puis placez une invocation ou un allié dans la Syncrise.",
+    "tip": "Les formes III (Dracinaire) et IV (Troncaille) sont les plus sûres pour encaisser la Syncrise sans prendre les 1 200 dégâts."
+  },
+  "melancolie de la vagabonde": {
+    "invul": "Cachette du Vent Voyageur (3 salles). Le boss et les Zéphyvernes ont l'état Vents d'Émeraude (invulnérable à distance, intaclable, intacleur). Retirez-le jusqu'au prochain tour du monstre en tapant en mêlée (TP symétrique + pousse 2 autour) ou via dommages de poussée (pousse 2 autour).",
+    "danger": "Montagne Solitaire : en début de tour, la Mélancolie repousse toutes les entités en LDV selon ses PV (4 cases de 100–70 %, 6 cases de 69–50 %, 8 cases de 49–30 %, plus rien sous 30 %). Taper à distance sous Vents d'Émeraude repousse l'attaquant de 2 cases.",
+    "control": "Coupez les lignes de vue pour limiter les dommages de poussée de Montagne Solitaire et délockez en mêlée ou aux do pou avant votre tour de dégâts distance.",
+    "tip": "Privilégiez les éléments Terre ou Feu (faiblesses) et prévoyez de bonnes résistances Air (30 %+)."
+  },
+  "zuhul le gardien": {
+    "invul": "Titan de La Source (Temple Bellaphone, combat prévu à 8 sans modulation, 100 000 PV, 10 % résis partout). Invulnérable au départ + seuil à 20 % PV (levé après la Fissure d'Ébène T5). Tuez le Dard d'Ivoire (invoqué à gauche au début, TP gauche/droite/bas toutes les 2T) pour rendre Zuhul définitivement vulnérable ! Hitbox rouge multi-cases (collé = mêlée).",
+    "danger": "Tous ses sorts sont à PO infinie ! Cycle des 5 Dofus : T1 Matrice Turquoise, T2 Éruption Pourpre, T3 Ouragan Émeraude, T4 Geyser Ocre, T5 Fissure d'Ébène (puis reprise 2T après). Calcination (1 000 Feu + poison 1 000 2T), Typhon (Bourrasque Émeraude = 1 500 Air cercle 3 au tour suivant), Asphyxie (1 250 Terre -3 PA carré 2 dès T2).",
+    "control": "Débuffez Consécration (Protection Ivoire réduit la 1re attaque de 90 % puis +10 % rési 2T). Écartez les 2 cibles de Bourrasque Émeraude (cercle 3) avant le tour suivant. Vortex cible les 2 persos avec le plus de fuite.",
+    "tip": "3 minutes de préparation au début. Utilisez les Revanches des boss de La Source pour activer les renforcements et looter des Dracorunes."
   }
 }

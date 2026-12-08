@@ -1363,6 +1363,35 @@ const EXTRA_FACTIONS: DofusSeed[] = [
     traits: ['Forgerons', 'Sept clans', 'Rancunes'],
     note: "Leurs bibles des rancunes sont plus épaisses que leurs livres d'histoire. On y trouve même un vol de marteau entre deux sœurs.",
   }),
+  sheet({
+    id: 'fac-bellaphones',
+    arc: 'Les Factions',
+    name: 'Les Bellaphones',
+    epithet: 'Enfants de la Source et des Six Dragons',
+    portrait: './img/db/fac-bellaphones.png',
+    faction: 'Les Six Lignées de la Source',
+    origin: 'La Source',
+    status: 'vivant',
+    role: 'Allié',
+    firstAppearance: 'Dévotion aux dragons primordiaux (3.8)',
+    quote: '« La Source est restée inhabitée pendant très longtemps... Aujourd’hui, des Bellaphones naissent à nouveau. »',
+    summary:
+      "Peuple très ancien apparu à l'aube du monde, les Bellaphones ne connaissent ni l'enfance ni le vieillissement ordinaire : vivant d'abord sous la forme de petites créatures aquatiques, ils naissent par métamorphose lorsqu'ils approchent les éclats de coquilles des six Dofus Primordiaux qui reposent au fond de La Source.\n\nDivisés en six lignées liées aux Dragons Primordiaux — Pourpre (Ignemikhal), Émeraude (Aerafal), Ocre (Terrakourial), Ébène (Grougalorasalar), Ivoire (Dardondakal) et Turquoise (Aguabrial) — ils furent guidés à l'origine par les Six Sœurs Primordiales : Guira la Protectrice, Elil la Vagabonde, Ninma l'Historienne, Eresh la Psychopompe, Utu la Juge et leur aînée Tiama la Doyenne. Après des millénaires de silence, de nouveaux Bellaphones s'éveillent sous la conduite de la Dame du Lac.",
+    entries: [
+      ['L’Aube du Monde', 'Nés des coquilles primordiales', "Au fond de La Source, des créatures aquatiques se métamorphosent au contact des éclats des six Dofus Primordiaux, donnant naissance aux six lignées Bellaphones."],
+      ['Les Six Sœurs Primordiales', 'La fracture de La Source', "Traumatisée par la mort d'Aguabrial et consumée par sa haine des Dixiens, Tiama s'oppose à ses cinq sœurs — Guira, Elil, Ninma, Eresh et Utu — qui dressent cinq barrages élémentaires pour contenir Zuhul le Gardien."],
+      ['MàJ 3.8', 'Le réveil de La Source', "De nouveaux Bellaphones naissent à nouveau. Guidés par la Dame du Lac et rejoints par le héraut Ninartu (descendant de Ninma), les aventuriers brisent les barrages, déjouent la trahison de Tiama et désignent un nouveau gardien."],
+    ],
+    rels: [
+      ['Tiama', 'Doyenne de la lignée Turquoise', 'enemy'],
+      ['Dame du Lac', 'Guide des jeunes Bellaphones', 'ally'],
+      ['Ninartu', 'Héraut des dragons, descendant de Ninma', 'ally'],
+      ['Aguabrial', 'Dragon Primordial de la lignée Turquoise', 'ally'],
+      ['Dardondakal', 'Dragon Primordial de la lignée Ivoire', 'ally'],
+    ],
+    traits: ['Six lignées', 'Dragons Primordiaux', 'La Source'],
+    note: "La Dame du Lac rappelle que leur histoire ancienne s'est longtemps perdue entre les générations — seuls les écrits de La Source et les esprits des Sœurs en gardent la mémoire.",
+  }),
 ];
 
 export const PANTHEON_SEEDS: DofusSeed[] = [...GODS, ...FACTIONS, ...EXTRA_FACTIONS, ...PROTECTORS];
@@ -1385,6 +1414,7 @@ export const FACTION_LINKS: Array<[RegExp, string]> = [
   [/pandikazes/i, 'fac-pandikazes'],
   [/dopeul/i, 'fac-dopeuls'],
   [/nimbos|martegel|vert-de-gris/i, 'fac-nimbos'],
+  [/bellaphone|la source|sœurs primordiales/i, 'fac-bellaphones'],
   [/roublard/i, 'fac-roublards'],
   [/pandassemblée|conseil spirituel de pandala/i, 'fac-pandassemblee'],
   [/huppermage/i, 'fac-huppermages'],
